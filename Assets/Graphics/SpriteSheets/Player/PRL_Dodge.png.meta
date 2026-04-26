@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 427904e8bb23eb3be8444b662ac74d9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8418850802644109755
+    second: PRL_Dodge_0
+  - first:
+      213: -2337670165504733451
+    second: PRL_Dodge_1
+  - first:
+      213: -8632638197113577598
+    second: PRL_Dodge_2
+  - first:
+      213: 8147953119914910559
+    second: PRL_Dodge_3
+  - first:
+      213: 3009315971096370347
+    second: PRL_Dodge_4
+  - first:
+      213: -5849093004714540124
+    second: PRL_Dodge_5
+  - first:
+      213: -3255876511511202720
+    second: PRL_Dodge_6
+  - first:
+      213: -4604143298017005309
+    second: PRL_Dodge_7
+  - first:
+      213: -6598802570927602197
+    second: PRL_Dodge_8
+  - first:
+      213: 4635179513785421783
+    second: PRL_Dodge_9
+  - first:
+      213: -5239454983559104415
+    second: PRL_Dodge_10
+  - first:
+      213: -5158739543176891987
+    second: PRL_Dodge_11
+  - first:
+      213: -3454836023277155471
+    second: PRL_Dodge_12
+  - first:
+      213: 5078864143733592873
+    second: PRL_Dodge_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PRL_Dodge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 793
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb94d943334c5d470800000000000000
+      internalID: 8418850802644109755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_1
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 793
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fecf07be5dee8fd0800000000000000
+      internalID: -2337670165504733451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_2
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 793
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f93922c45b23880800000000000000
+      internalID: -8632638197113577598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_3
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 793
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53601f5138531170800000000000000
+      internalID: 8147953119914910559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacdb128eec33c920800000000000000
+      internalID: 3009315971096370347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_5
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 562
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a384cbe6e8d3dea0800000000000000
+      internalID: -5849093004714540124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_6
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 562
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06436da209dc0d2d0800000000000000
+      internalID: -3255876511511202720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_7
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 562
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30173b2701cca10c0800000000000000
+      internalID: -4604143298017005309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 331
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be50de016085c64a0800000000000000
+      internalID: -6598802570927602197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_9
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 331
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df0955a537735040800000000000000
+      internalID: 4635179513785421783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_10
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 331
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1683f48c377b947b0800000000000000
+      internalID: -5239454983559104415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_11
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 331
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da13e28b7b97868b0800000000000000
+      internalID: -5158739543176891987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b875bf0f4fd00d0800000000000000
+      internalID: -3454836023277155471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Dodge_13
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 100
+        width: 239
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92395bd9700cb7640800000000000000
+      internalID: 5078864143733592873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b7051b8518be442f583b29ed9d797dc5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":239.0,"y":231.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PRL_Dodge_0: 8418850802644109755
+      PRL_Dodge_1: -2337670165504733451
+      PRL_Dodge_10: -5239454983559104415
+      PRL_Dodge_11: -5158739543176891987
+      PRL_Dodge_12: -3454836023277155471
+      PRL_Dodge_13: 5078864143733592873
+      PRL_Dodge_2: -8632638197113577598
+      PRL_Dodge_3: 8147953119914910559
+      PRL_Dodge_4: 3009315971096370347
+      PRL_Dodge_5: -5849093004714540124
+      PRL_Dodge_6: -3255876511511202720
+      PRL_Dodge_7: -4604143298017005309
+      PRL_Dodge_8: -6598802570927602197
+      PRL_Dodge_9: 4635179513785421783
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

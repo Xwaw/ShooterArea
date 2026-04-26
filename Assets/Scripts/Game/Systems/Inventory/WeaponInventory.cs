@@ -1,0 +1,55 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using Variables.Enums.Inventory;
+
+namespace Game.Systems.Inventory
+{
+    public class WeaponInventory : MonoBehaviour
+    {
+        public List<ItemData> Slots { get; set; } = new List<ItemData>();
+        private int ActiveSlot { get; set; }
+        public event Action<ItemData> OnWeaponChanged;
+
+        private void Start()
+        {
+            if(Slots.Count > 0)
+                OnWeaponChanged?.Invoke(GetActiveItem());
+        }
+
+        public void AddItem(ItemData weapon)
+        {
+            if (weapon.Type != ItemType.Weapon)
+                return;
+            
+            Slots.Add(weapon);
+            
+            if(Slots.Count == 1)
+                OnWeaponChanged?.Invoke(weapon);
+        }
+
+        public void RemoveItem(int slotIndex)
+        {
+            Slots.RemoveAt(slotIndex);
+        }
+
+        public void Scroll(float direction)
+        {
+            if (Slots.Count == 0) return;
+            ActiveSlot += (int) direction;
+            
+            if (ActiveSlot < 0)
+                ActiveSlot = Slots.Count - 1;
+
+            if (ActiveSlot >= Slots.Count)
+                ActiveSlot = 0;
+            
+            OnWeaponChanged?.Invoke(GetActiveItem());
+        }
+
+        public ItemData GetActiveItem()
+        {
+            return Slots.Count == 0 ? null : Slots[ActiveSlot];
+        }
+    }
+}

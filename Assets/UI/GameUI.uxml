@@ -1,0 +1,18 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Root" style="flex-grow: 1; bottom: 0; right: 0; position: absolute; left: 0; top: 0;">
+        <ui:VisualElement name="TopBar" style="flex-grow: 1; width: auto; height: auto; min-height: auto; background-size: 100% 10%; background-color: rgba(0, 0, 0, 0.51); top: auto; max-height: 80px; flex-direction: row;">
+            <ui:VisualElement name="HealthComponent" style="flex-grow: 1; width: auto; min-width: auto; max-width: 50%; padding-top: 15px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; flex-direction: row;">
+                <ui:Label text="100%" name="HealthValue" style="position: relative; bottom: auto; right: auto; align-self: flex-end; justify-content: flex-start; align-content: center; white-space: pre; align-items: stretch; padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px; margin-left: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; font-size: 20px; -unity-font-style: bold; color: rgb(255, 255, 255); -unity-text-align: upper-right;" />
+                <ui:VisualElement name="HealthBorder" style="flex-grow: 1; bottom: 0; right: 0; top: 0; left: 0; border-top-width: 3px; border-right-width: 3px; border-left-width: 3px; border-bottom-width: 3px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); padding-top: 5px; padding-right: 5px; padding-bottom: 5px; padding-left: 5px; margin-top: 10px; margin-right: 35px; margin-bottom: 10px; margin-left: 10px; width: auto; min-width: auto;">
+                    <ui:VisualElement name="HealthBar" style="flex-grow: 1; background-color: rgb(0, 255, 0); max-width: 100%;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="WeaponComponent" style="flex-grow: 1; align-content: flex-start; align-self: center; padding-right: 2%;">
+                <ui:Label name="WeaponName" text="Weapon: Usp" style="-unity-font-style: bold; color: rgb(255, 255, 255); align-self: flex-end;" />
+                <ui:Label name="AmmoValue" text="Ammo: 30/75" style="color: rgb(255, 255, 255); -unity-font-style: bold; align-self: flex-end;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Content" style="flex-grow: 1; min-width: auto; bottom: auto; top: auto;" />
+        <ui:VisualElement name="BottomBar" style="flex-grow: 1; max-height: 80px; background-color: rgba(0, 0, 0, 0.51);" />
+    </ui:VisualElement>
+</ui:UXML>

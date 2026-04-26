@@ -1,0 +1,1396 @@
+fileFormatVersion: 2
+guid: baa2007b1d38d32898adffa385909f6a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4819230105128422624
+    second: PRL_Idle_0
+  - first:
+      213: 5418657083354288630
+    second: PRL_Idle_1
+  - first:
+      213: -6825225319370425517
+    second: PRL_Idle_2
+  - first:
+      213: -5750291120016445352
+    second: PRL_Idle_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PRL_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec4c0b4f3851e240800000000000000
+      internalID: 4819230105128422624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f19cf478efe23b40800000000000000
+      internalID: 5418657083354288630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b7ceecbbde741a0800000000000000
+      internalID: -6825225319370425517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850365451bcd230b0800000000000000
+      internalID: -5750291120016445352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763aa405ca9aaf407baa8f852bf890dc
+      internalID: 2034419934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec5d58c18b3b3913838f048fa8faf50
+      internalID: -54227254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd662672586b547e5b22eaf1fae934dc
+      internalID: 2049023380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d6329fd5d1813318c2bcd51377cac8
+      internalID: 1310424835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3560e63d9570d9693cea99d6a34567
+      internalID: 838683599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 794239a27d92dfd8d89f0a266e020f5b
+      internalID: -1471075285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35d14f60bcf3322639eca27008929e33
+      internalID: 1038741587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24b1559d2c17fee6b908ffb0629725c
+      internalID: 923016284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3069fcdd3efef8b8d96f144f76ecc0d0
+      internalID: 2021126962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e32dca5cc26d85c98ccd3a63558c8c
+      internalID: -2005044176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 780
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a05d5f970ac8c1c91135955ee98b3d
+      internalID: 1545733690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b106e875de697f889dc863ac624d12
+      internalID: -1994825009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135d6efafc96a5fe5bbac4fb0a82e2f3
+      internalID: -1816700397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d38f6a82c20da948f29104f046c3e0
+      internalID: -2138176138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4910a4969f1d0e27ea5bc0bfc5aadf61
+      internalID: -672793641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf428f26ac399b5eb752a5cc9aa6fe3
+      internalID: -1349277998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0da43307cddad195a3761641739f3dc
+      internalID: -1893283880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_21
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82325cb627ff6bc2a9c2ec9d9888b58e
+      internalID: 12116737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_22
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca25caac8d1311388f431993e3883da
+      internalID: 1637225834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_23
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe7682e2bd0ee7783b09214894c3c5de
+      internalID: 34806886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_24
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219262085f97e20fb88f9a0e36e2b1ce
+      internalID: 816040667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_25
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b44e4cd57dfd6aed8af0261719f5f344
+      internalID: -1211547071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed03ae35853316d0ad7f67bb4f72190
+      internalID: 339483779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87b8ff2ae0180066b1e44ca29b36363
+      internalID: -195454705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606a89cdf32773cfe9373f7795c3e90f
+      internalID: -395272290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 536
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc1f29ea4d2eceae84dd424a6450334
+      internalID: 1147598868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a195862d06a931d08a6d6d12cb54480e
+      internalID: 1761013510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_31
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3074b073d425e1e19fc3167a4dc874b
+      internalID: -1187054473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_32
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2766e976ee5159faa8822174fffa2753
+      internalID: -1994700743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_33
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2fb41a779b676ab8184f07db5d950d
+      internalID: 1145889564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_34
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9384a7e2081f4dd38a3dcf9e7570617f
+      internalID: -403133406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_35
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02a1db070a03119e98ef7e99786419d
+      internalID: 2021957940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_36
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590735f5a4a09165f8525473ef4d86d4
+      internalID: -829361490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_37
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12db798122dea71686ebd907ac0f120
+      internalID: -915228802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_38
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5c3a5579a2df4389312c2e35142481
+      internalID: -1134025044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_39
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ac48353fbf0fe86a76c5c7769fe167
+      internalID: -2086984236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_40
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dddbb30f319d9a0d90a5659756a1341
+      internalID: -2003340007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_41
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ce9b9c5788b4f2982a497923dae0e0
+      internalID: 1541531158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_42
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba931d804e01aab72b578194ed624023
+      internalID: -334023673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_43
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45d5993b3f65f9897b712a21ba1f3810
+      internalID: 736470759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_44
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 292
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f79887e1693ca1e972cd817038cc60
+      internalID: -1385808043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c1f853acf0af33cba37eacc9c4158a
+      internalID: -1173763539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_46
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1923375eaa5f4160e8b13d5f44c94c7d
+      internalID: 934513541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_47
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79bdf5ba3f2d74a0e95b727620322f49
+      internalID: 1358345516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_48
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861d421c5f350c5f697851fa5cb4afaa
+      internalID: -2132592378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_49
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36062bd4bddca1ab9b0c439b93018e1c
+      internalID: 516225704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_50
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11c78f1123af9373a491bc6498295de
+      internalID: 1100886529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_51
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91387fccd07bff24db52902a064a0368
+      internalID: 1748923505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_52
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f01fa6f3f6975949a27c92aeb1dc81a
+      internalID: 1201867812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_53
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd5a2f23d6bf3ad78a937b9679a5bc5
+      internalID: 600736537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRL_Idle_54
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 48
+        width: 66
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e236c0122f0c2a60385c2010c422d00f
+      internalID: -40196057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11a98622cb35f34eab0a4549e7a49fa9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":66.0,"y":244.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PRL_Idle_0: 4819230105128422624
+      PRL_Idle_1: 5418657083354288630
+      PRL_Idle_10: 1038741587
+      PRL_Idle_11: 923016284
+      PRL_Idle_12: 2021126962
+      PRL_Idle_13: -2005044176
+      PRL_Idle_14: 1545733690
+      PRL_Idle_15: -1994825009
+      PRL_Idle_16: -1816700397
+      PRL_Idle_17: -2138176138
+      PRL_Idle_18: -672793641
+      PRL_Idle_19: -1349277998
+      PRL_Idle_2: -6825225319370425517
+      PRL_Idle_20: -1893283880
+      PRL_Idle_21: 12116737
+      PRL_Idle_22: 1637225834
+      PRL_Idle_23: 34806886
+      PRL_Idle_24: 816040667
+      PRL_Idle_25: -1211547071
+      PRL_Idle_26: 339483779
+      PRL_Idle_27: -195454705
+      PRL_Idle_28: -395272290
+      PRL_Idle_29: 1147598868
+      PRL_Idle_3: -5750291120016445352
+      PRL_Idle_30: 1761013510
+      PRL_Idle_31: -1187054473
+      PRL_Idle_32: -1994700743
+      PRL_Idle_33: 1145889564
+      PRL_Idle_34: -403133406
+      PRL_Idle_35: 2021957940
+      PRL_Idle_36: -829361490
+      PRL_Idle_37: -915228802
+      PRL_Idle_38: -1134025044
+      PRL_Idle_39: -2086984236
+      PRL_Idle_4: 2034419934
+      PRL_Idle_40: -2003340007
+      PRL_Idle_41: 1541531158
+      PRL_Idle_42: -334023673
+      PRL_Idle_43: 736470759
+      PRL_Idle_44: -1385808043
+      PRL_Idle_45: -1173763539
+      PRL_Idle_46: 934513541
+      PRL_Idle_47: 1358345516
+      PRL_Idle_48: -2132592378
+      PRL_Idle_49: 516225704
+      PRL_Idle_5: -54227254
+      PRL_Idle_50: 1100886529
+      PRL_Idle_51: 1748923505
+      PRL_Idle_52: 1201867812
+      PRL_Idle_53: 600736537
+      PRL_Idle_54: -40196057
+      PRL_Idle_6: 2049023380
+      PRL_Idle_7: 1310424835
+      PRL_Idle_8: 838683599
+      PRL_Idle_9: -1471075285
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

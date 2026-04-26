@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: bc8975d86bd0bd3a4b6f55d2801836f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8505785766439054085
+    second: MELEE_ElectricSword_0
+  - first:
+      213: -1319352866322168256
+    second: MELEE_ElectricSword_1
+  - first:
+      213: -8137092258168467423
+    second: MELEE_ElectricSword_2
+  - first:
+      213: 621502535788362968
+    second: MELEE_ElectricSword_3
+  - first:
+      213: 5878939270125693106
+    second: MELEE_ElectricSword_4
+  - first:
+      213: 3892315255455072707
+    second: MELEE_ElectricSword_5
+  - first:
+      213: 2502695881716408567
+    second: MELEE_ElectricSword_6
+  - first:
+      213: 7588549219822167962
+    second: MELEE_ElectricSword_7
+  - first:
+      213: -1357090205551276809
+    second: MELEE_ElectricSword_8
+  - first:
+      213: 2513516301256693124
+    second: MELEE_ElectricSword_9
+  - first:
+      213: -9182538438907813151
+    second: MELEE_ElectricSword_10
+  - first:
+      213: 8784199839069690898
+    second: MELEE_ElectricSword_11
+  - first:
+      213: 1056393170912957125
+    second: MELEE_ElectricSword_12
+  - first:
+      213: 8682890310174602774
+    second: MELEE_ElectricSword_13
+  - first:
+      213: 4380801783586474842
+    second: MELEE_ElectricSword_14
+  - first:
+      213: 154476680968421190
+    second: MELEE_ElectricSword_15
+  - first:
+      213: -7620821054989861929
+    second: MELEE_ElectricSword_16
+  - first:
+      213: -1727013245353378862
+    second: MELEE_ElectricSword_17
+  - first:
+      213: -6418589408947616432
+    second: MELEE_ElectricSword_18
+  - first:
+      213: -7635453562708129475
+    second: MELEE_ElectricSword_19
+  - first:
+      213: -939886347714192176
+    second: MELEE_ElectricSword_20
+  - first:
+      213: 2732763385817539956
+    second: MELEE_ElectricSword_21
+  - first:
+      213: -8228977694459659831
+    second: MELEE_ElectricSword_22
+  - first:
+      213: -4995869905288818179
+    second: MELEE_ElectricSword_23
+  - first:
+      213: 943576693340693606
+    second: MELEE_ElectricSword_24
+  - first:
+      213: 162958199369131392
+    second: MELEE_ElectricSword_25
+  - first:
+      213: -2204626106618320892
+    second: MELEE_ElectricSword_26
+  - first:
+      213: 6699872825305598231
+    second: MELEE_ElectricSword_27
+  - first:
+      213: 5184110461697181825
+    second: MELEE_ElectricSword_28
+  - first:
+      213: 4467432274618871060
+    second: MELEE_ElectricSword_29
+  - first:
+      213: -6181374450050005645
+    second: MELEE_ElectricSword_30
+  - first:
+      213: -4764879286945222209
+    second: MELEE_ElectricSword_31
+  - first:
+      213: 7775733544682556571
+    second: MELEE_ElectricSword_32
+  - first:
+      213: -2928872881134821335
+    second: MELEE_ElectricSword_33
+  - first:
+      213: 6647879919920541024
+    second: MELEE_ElectricSword_34
+  - first:
+      213: 8764945260784759953
+    second: MELEE_ElectricSword_35
+  - first:
+      213: -782128837393037533
+    second: MELEE_ElectricSword_36
+  - first:
+      213: -1678378478471198661
+    second: MELEE_ElectricSword_37
+  - first:
+      213: 7365947193134768002
+    second: MELEE_ElectricSword_38
+  - first:
+      213: -762766215089763384
+    second: MELEE_ElectricSword_39
+  - first:
+      213: 3845572358316552175
+    second: MELEE_ElectricSword_40
+  - first:
+      213: -6796840052919994006
+    second: MELEE_ElectricSword_41
+  - first:
+      213: 6931738387212546791
+    second: MELEE_ElectricSword_42
+  - first:
+      213: -6324156978079337150
+    second: MELEE_ElectricSword_43
+  - first:
+      213: 7507170111428807439
+    second: MELEE_ElectricSword_44
+  - first:
+      213: -5859671304519465098
+    second: MELEE_ElectricSword_45
+  - first:
+      213: -6853389627397699848
+    second: MELEE_ElectricSword_46
+  - first:
+      213: 4617149918077288215
+    second: MELEE_ElectricSword_47
+  - first:
+      213: 8156873895572160253
+    second: MELEE_ElectricSword_48
+  - first:
+      213: 2796214855911091702
+    second: MELEE_ElectricSword_49
+  - first:
+      213: 8971701164185448156
+    second: MELEE_ElectricSword_50
+  - first:
+      213: -6316071455042155562
+    second: MELEE_ElectricSword_51
+  - first:
+      213: 7926636087129059858
+    second: MELEE_ElectricSword_52
+  - first:
+      213: -7944105519061648479
+    second: MELEE_ElectricSword_53
+  - first:
+      213: -6181168118798249832
+    second: MELEE_ElectricSword_54
+  - first:
+      213: 5244734125125283637
+    second: MELEE_ElectricSword_55
+  - first:
+      213: -2954002756755081487
+    second: MELEE_ElectricSword_56
+  - first:
+      213: 6002015775622368919
+    second: MELEE_ElectricSword_57
+  - first:
+      213: -1934465399865184727
+    second: MELEE_ElectricSword_58
+  - first:
+      213: -1182841629214945518
+    second: MELEE_ElectricSword_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_0
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 3882
+        width: 99
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b6c28c61f9a0670800000000000000
+      internalID: 8505785766439054085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_1
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 3880
+        width: 107
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046497dee87b0bde0800000000000000
+      internalID: -1319352866322168256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_2
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 3877
+        width: 140
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120994f04bd331f80800000000000000
+      internalID: -8137092258168467423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_3
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 3862
+        width: 170
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc7ba0734500a800800000000000000
+      internalID: 621502535788362968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_4
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 3744
+        width: 135
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8afe34e10369150800000000000000
+      internalID: 5878939270125693106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_5
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 3777
+        width: 221
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1cb3b3a18440630800000000000000
+      internalID: 3892315255455072707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_6
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 3912
+        width: 206
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f02a8205ac5bb220800000000000000
+      internalID: 2502695881716408567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_7
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 3925
+        width: 177
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9761104f41ff4960800000000000000
+      internalID: 7588549219822167962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_8
+      rect:
+        serializedVersion: 2
+        x: 3442
+        y: 3922
+        width: 149
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc44f1f5a5aa2de0800000000000000
+      internalID: -1357090205551276809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_9
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 3569
+        width: 151
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4851f8142cdc1e220800000000000000
+      internalID: 2513516301256693124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 3568
+        width: 151
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2a784e0f1119080800000000000000
+      internalID: -9182538438907813151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_11
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 3568
+        width: 150
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cdac3863fb7e970800000000000000
+      internalID: 8784199839069690898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_12
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 3573
+        width: 162
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c25a6fedff09ae00800000000000000
+      internalID: 1056393170912957125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_13
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 3580
+        width: 172
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61673a1bbb2df7870800000000000000
+      internalID: 8682890310174602774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_14
+      rect:
+        serializedVersion: 2
+        x: 2121
+        y: 3581
+        width: 172
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bc11ef20cbbcc30800000000000000
+      internalID: 4380801783586474842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_15
+      rect:
+        serializedVersion: 2
+        x: 2529
+        y: 3576
+        width: 177
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f343f09bfc42200800000000000000
+      internalID: 154476680968421190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_16
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 3575
+        width: 175
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbf28890a76d3690800000000000000
+      internalID: -7620821054989861929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_17
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 3577
+        width: 177
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db315c7a9a6808e0800000000000000
+      internalID: -1727013245353378862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 3230
+        width: 194
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055c79090f69ce6a0800000000000000
+      internalID: -6418589408947616432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_19
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 3221
+        width: 218
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d398ac7607b690690800000000000000
+      internalID: -7635453562708129475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_20
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 3077
+        width: 229
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc9143b85ad4f2f0800000000000000
+      internalID: -939886347714192176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_21
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 3106
+        width: 212
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47529d212d9bce520800000000000000
+      internalID: 2732763385817539956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_22
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 3141
+        width: 168
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c97e19c26ccccd80800000000000000
+      internalID: -8228977694459659831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_23
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 3185
+        width: 143
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df112375aca1baab0800000000000000
+      internalID: -4995869905288818179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_24
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 3185
+        width: 98
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664e8e8d002481d00800000000000000
+      internalID: 943576693340693606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_25
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 3188
+        width: 88
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08562a27e91f24200800000000000000
+      internalID: 162958199369131392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_26
+      rect:
+        serializedVersion: 2
+        x: 3438
+        y: 3188
+        width: 90
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40866749c389761e0800000000000000
+      internalID: -2204626106618320892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_27
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 2833
+        width: 90
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71902a056dabafc50800000000000000
+      internalID: 6699872825305598231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_28
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 2834
+        width: 127
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188c8d19ff8a1f740800000000000000
+      internalID: 5184110461697181825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_29
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 2871
+        width: 229
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41de5cafbf18ffd30800000000000000
+      internalID: 4467432274618871060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_30
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 2867
+        width: 185
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375081120b8573aa0800000000000000
+      internalID: -6181374450050005645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_31
+      rect:
+        serializedVersion: 2
+        x: 2496
+        y: 2856
+        width: 200
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb17300b88fbfddb0800000000000000
+      internalID: -4764879286945222209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_32
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 2931
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c84e61674f8eb60800000000000000
+      internalID: 7775733544682556571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_33
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 2840
+        width: 150
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9202fa7e1ad8a57d0800000000000000
+      internalID: -2928872881134821335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_34
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 2811
+        width: 178
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de050b093024c50800000000000000
+      internalID: 6647879919920541024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_35
+      rect:
+        serializedVersion: 2
+        x: 2914
+        y: 2844
+        width: 198
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194b1d8a64753a970800000000000000
+      internalID: 8764945260784759953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_36
+      rect:
+        serializedVersion: 2
+        x: 3338
+        y: 2841
+        width: 190
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327499e57f15525f0800000000000000
+      internalID: -782128837393037533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_37
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2493
+        width: 190
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3840109aa335b8e0800000000000000
+      internalID: -1678378478471198661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_38
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 2504
+        width: 191
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f551912f9193660800000000000000
+      internalID: 7365947193134768002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_39
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 2496
+        width: 183
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbc7ee2b2c1a65f0800000000000000
+      internalID: -762766215089763384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_40
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 2471
+        width: 149
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefe4876fa73e5530800000000000000
+      internalID: 3845572358316552175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_41
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 2460
+        width: 183
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a697e8aabf5cca1a0800000000000000
+      internalID: -6796840052919994006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_42
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 2414
+        width: 177
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e23eb5565b723060800000000000000
+      internalID: 6931738387212546791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_43
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 2397
+        width: 154
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245f5c93cb41c38a0800000000000000
+      internalID: -6324156978079337150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_44
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 2459
+        width: 165
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bc4201173de2860800000000000000
+      internalID: 7507170111428807439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_45
+      rect:
+        serializedVersion: 2
+        x: 3464
+        y: 2459
+        width: 183
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67741919ef34eaea0800000000000000
+      internalID: -5859671304519465098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_46
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 2043
+        width: 135
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f60d97d17ed3e0a0800000000000000
+      internalID: -6853389627397699848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_47
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 2122
+        width: 21
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f78b54369631040800000000000000
+      internalID: 4617149918077288215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_48
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2052
+        width: 211
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe3c3f4799033170800000000000000
+      internalID: 8156873895572160253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_49
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 2113
+        width: 168
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd2042b8962ec620800000000000000
+      internalID: 2796214855911091702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_50
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 2122
+        width: 149
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde6b3abca2e18c70800000000000000
+      internalID: 8971701164185448156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_51
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 2133
+        width: 119
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db4a32c97ec858a0800000000000000
+      internalID: -6316071455042155562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_52
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 2137
+        width: 98
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212be1d2681110e60800000000000000
+      internalID: 7926636087129059858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_53
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 2138
+        width: 86
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab3c1ebe1ed0c190800000000000000
+      internalID: -7944105519061648479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_54
+      rect:
+        serializedVersion: 2
+        x: 3034
+        y: 2125
+        width: 78
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8909f0e5854183aa0800000000000000
+      internalID: -6181168118798249832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_55
+      rect:
+        serializedVersion: 2
+        x: 3446
+        y: 2123
+        width: 97
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f267526e909c840800000000000000
+      internalID: 5244734125125283637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_56
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 2098
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6b61ac4264107d0800000000000000
+      internalID: -2954002756755081487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_57
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 2077
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e03424c817b4350800000000000000
+      internalID: 6002015775622368919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_58
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 2070
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e60c2d7f56725e0800000000000000
+      internalID: -1934465399865184727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MELEE_ElectricSword_59
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 2035
+        width: 129
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f49112ec3b59fe0800000000000000
+      internalID: -1182841629214945518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MELEE_ElectricSword_0: 8505785766439054085
+      MELEE_ElectricSword_1: -1319352866322168256
+      MELEE_ElectricSword_10: -9182538438907813151
+      MELEE_ElectricSword_11: 8784199839069690898
+      MELEE_ElectricSword_12: 1056393170912957125
+      MELEE_ElectricSword_13: 8682890310174602774
+      MELEE_ElectricSword_14: 4380801783586474842
+      MELEE_ElectricSword_15: 154476680968421190
+      MELEE_ElectricSword_16: -7620821054989861929
+      MELEE_ElectricSword_17: -1727013245353378862
+      MELEE_ElectricSword_18: -6418589408947616432
+      MELEE_ElectricSword_19: -7635453562708129475
+      MELEE_ElectricSword_2: -8137092258168467423
+      MELEE_ElectricSword_20: -939886347714192176
+      MELEE_ElectricSword_21: 2732763385817539956
+      MELEE_ElectricSword_22: -8228977694459659831
+      MELEE_ElectricSword_23: -4995869905288818179
+      MELEE_ElectricSword_24: 943576693340693606
+      MELEE_ElectricSword_25: 162958199369131392
+      MELEE_ElectricSword_26: -2204626106618320892
+      MELEE_ElectricSword_27: 6699872825305598231
+      MELEE_ElectricSword_28: 5184110461697181825
+      MELEE_ElectricSword_29: 4467432274618871060
+      MELEE_ElectricSword_3: 621502535788362968
+      MELEE_ElectricSword_30: -6181374450050005645
+      MELEE_ElectricSword_31: -4764879286945222209
+      MELEE_ElectricSword_32: 7775733544682556571
+      MELEE_ElectricSword_33: -2928872881134821335
+      MELEE_ElectricSword_34: 6647879919920541024
+      MELEE_ElectricSword_35: 8764945260784759953
+      MELEE_ElectricSword_36: -782128837393037533
+      MELEE_ElectricSword_37: -1678378478471198661
+      MELEE_ElectricSword_38: 7365947193134768002
+      MELEE_ElectricSword_39: -762766215089763384
+      MELEE_ElectricSword_4: 5878939270125693106
+      MELEE_ElectricSword_40: 3845572358316552175
+      MELEE_ElectricSword_41: -6796840052919994006
+      MELEE_ElectricSword_42: 6931738387212546791
+      MELEE_ElectricSword_43: -6324156978079337150
+      MELEE_ElectricSword_44: 7507170111428807439
+      MELEE_ElectricSword_45: -5859671304519465098
+      MELEE_ElectricSword_46: -6853389627397699848
+      MELEE_ElectricSword_47: 4617149918077288215
+      MELEE_ElectricSword_48: 8156873895572160253
+      MELEE_ElectricSword_49: 2796214855911091702
+      MELEE_ElectricSword_5: 3892315255455072707
+      MELEE_ElectricSword_50: 8971701164185448156
+      MELEE_ElectricSword_51: -6316071455042155562
+      MELEE_ElectricSword_52: 7926636087129059858
+      MELEE_ElectricSword_53: -7944105519061648479
+      MELEE_ElectricSword_54: -6181168118798249832
+      MELEE_ElectricSword_55: 5244734125125283637
+      MELEE_ElectricSword_56: -2954002756755081487
+      MELEE_ElectricSword_57: 6002015775622368919
+      MELEE_ElectricSword_58: -1934465399865184727
+      MELEE_ElectricSword_59: -1182841629214945518
+      MELEE_ElectricSword_6: 2502695881716408567
+      MELEE_ElectricSword_7: 7588549219822167962
+      MELEE_ElectricSword_8: -1357090205551276809
+      MELEE_ElectricSword_9: 2513516301256693124
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

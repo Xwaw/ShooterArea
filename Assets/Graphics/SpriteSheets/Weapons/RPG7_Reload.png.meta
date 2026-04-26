@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: 4be157bd2d2fbcaa5b3c507fd1f8c7f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6286891806927796079
+    second: RPG7_Reload_0
+  - first:
+      213: -3426875324716980769
+    second: RPG7_Reload_1
+  - first:
+      213: 330674087727736140
+    second: RPG7_Reload_2
+  - first:
+      213: -610750434233666877
+    second: RPG7_Reload_3
+  - first:
+      213: 3701856422169517930
+    second: RPG7_Reload_4
+  - first:
+      213: -6088814692766492429
+    second: RPG7_Reload_5
+  - first:
+      213: -3975240168506641118
+    second: RPG7_Reload_6
+  - first:
+      213: 327693478986115592
+    second: RPG7_Reload_7
+  - first:
+      213: 6771119686379848222
+    second: RPG7_Reload_8
+  - first:
+      213: -6100864526336339999
+    second: RPG7_Reload_9
+  - first:
+      213: -3874823679339234855
+    second: RPG7_Reload_10
+  - first:
+      213: -8713780191669914518
+    second: RPG7_Reload_11
+  - first:
+      213: -8035070242383147289
+    second: RPG7_Reload_12
+  - first:
+      213: -2503464512555272804
+    second: RPG7_Reload_13
+  - first:
+      213: -6129664479550034036
+    second: RPG7_Reload_14
+  - first:
+      213: -2580421655272376787
+    second: RPG7_Reload_15
+  - first:
+      213: -5028605617069195808
+    second: RPG7_Reload_16
+  - first:
+      213: -5092547843255851538
+    second: RPG7_Reload_17
+  - first:
+      213: 3163043442427329024
+    second: RPG7_Reload_18
+  - first:
+      213: 902185933691475473
+    second: RPG7_Reload_19
+  - first:
+      213: -888728907313450525
+    second: RPG7_Reload_20
+  - first:
+      213: 8022839546065752128
+    second: RPG7_Reload_21
+  - first:
+      213: 8164210634007223406
+    second: RPG7_Reload_22
+  - first:
+      213: -766658242412882981
+    second: RPG7_Reload_23
+  - first:
+      213: -5238340346125926159
+    second: RPG7_Reload_24
+  - first:
+      213: -4078472671503639381
+    second: RPG7_Reload_25
+  - first:
+      213: -3956448283908164288
+    second: RPG7_Reload_26
+  - first:
+      213: 7728017751375702676
+    second: RPG7_Reload_27
+  - first:
+      213: 2406871145083688958
+    second: RPG7_Reload_28
+  - first:
+      213: -7855787740711191372
+    second: RPG7_Reload_29
+  - first:
+      213: -7584400532344745627
+    second: RPG7_Reload_30
+  - first:
+      213: 7288168771730928141
+    second: RPG7_Reload_31
+  - first:
+      213: -4668806222748761460
+    second: RPG7_Reload_32
+  - first:
+      213: 2037528666685389628
+    second: RPG7_Reload_33
+  - first:
+      213: -5384472233472269393
+    second: RPG7_Reload_34
+  - first:
+      213: -8396636721949457949
+    second: RPG7_Reload_35
+  - first:
+      213: 4311633393180754216
+    second: RPG7_Reload_36
+  - first:
+      213: -9041167431731302876
+    second: RPG7_Reload_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RPG7_Reload_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1873
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3035922, y: 0.6155985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19841c2063970c8a0800000000000000
+      internalID: -6286891806927796079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1873
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3035922, y: 0.6155985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd561bc6c0b4170d0800000000000000
+      internalID: -3426875324716980769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1873
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30374074, y: 0.61214495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45207fa45ac69400800000000000000
+      internalID: 330674087727736140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1873
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30161786, y: 0.6171568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2361947bd2687f0800000000000000
+      internalID: -610750434233666877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1698
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3008755, y: 0.61601424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f99ec7dc2af5330800000000000000
+      internalID: 3701856422169517930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1698
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30237913, y: 0.61666644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8597efb4f208ba0800000000000000
+      internalID: -6088814692766492429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1696
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3040886, y: 0.6258768}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2253c43e02c15d8c0800000000000000
+      internalID: -3975240168506641118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1698
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30334163, y: 0.61281043}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aed22ab733c8400800000000000000
+      internalID: 327693478986115592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1523
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30486244, y: 0.61632043}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124356da79d7fd50800000000000000
+      internalID: 6771119686379848222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1523
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3056532, y: 0.61388534}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efc0fc7900655ba0800000000000000
+      internalID: -6100864526336339999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1523
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30413055, y: 0.6139425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d976b1b46cd93ac0800000000000000
+      internalID: -3874823679339234855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1523
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30394173, y: 0.6134766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64fda0551f621780800000000000000
+      internalID: -8713780191669914518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1348
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30419847, y: 0.612576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eec079af22bd7090800000000000000
+      internalID: -8035070242383147289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1348
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30446053, y: 0.6166887}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95b85d2a48e14dd0800000000000000
+      internalID: -2503464512555272804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1348
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3044696, y: 0.6155859}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f2718d1ae0feaa0800000000000000
+      internalID: -6129664479550034036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1348
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30478597, y: 0.6177713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26b3ca1d20803cd0800000000000000
+      internalID: -2580421655272376787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1173
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30745423, y: 0.61731446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed7e0f75ddc63ab0800000000000000
+      internalID: -5028605617069195808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1173
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30695117, y: 0.6162661}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5ad01d7b2a359b0800000000000000
+      internalID: -5092547843255851538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1173
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30396962, y: 0.6153648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a720b904365eb20800000000000000
+      internalID: 3163043442427329024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1173
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30463982, y: 0.6135359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116d803a355358c00800000000000000
+      internalID: 902185933691475473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 998
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.303299, y: 0.6131494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1f5f974c99aa3f0800000000000000
+      internalID: -888728907313450525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 998
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30281734, y: 0.614345}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04094317f0ad65f60800000000000000
+      internalID: 8022839546065752128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 998
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30483818, y: 0.61259764}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c9777d05a1d4170800000000000000
+      internalID: 8164210634007223406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 998
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30401778, y: 0.6136482}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3dad4f3684c55f0800000000000000
+      internalID: -766658242412882981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 823
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.303664, y: 0.6158897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f04198853dad47b0800000000000000
+      internalID: -5238340346125926159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_25
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 823
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3033998, y: 0.61255896}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac13e4c6ba5667c0800000000000000
+      internalID: -4078472671503639381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 823
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3020723, y: 0.6132366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04533797f3fd719c0800000000000000
+      internalID: -3956448283908164288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_27
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 823
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30384445, y: 0.6151451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a69a8333f6f3b60800000000000000
+      internalID: 7728017751375702676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30590117, y: 0.61273193}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7d9d6ed8ce66120800000000000000
+      internalID: 2406871145083688958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_29
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 648
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30449748, y: 0.61084056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc7a0ceba2aaf290800000000000000
+      internalID: -7855787740711191372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_30
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 648
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30227494, y: 0.61118585}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561de4356ebceb690800000000000000
+      internalID: -7584400532344745627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_31
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 648
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30512142, y: 0.6102145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02fd1e22e6c42560800000000000000
+      internalID: 7288168771730928141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 473
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30427268, y: 0.61231863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c824def0a71153fb0800000000000000
+      internalID: -4668806222748761460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 473
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30675876, y: 0.6109476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b357de681c64c10800000000000000
+      internalID: 2037528666685389628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 473
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30924392, y: 0.60834056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa36ee428038645b0800000000000000
+      internalID: -5384472233472269393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 473
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3045807, y: 0.6119611}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1c3308367297b80800000000000000
+      internalID: -8396636721949457949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 298
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.30418167, y: 0.61126167}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82140422abff5db30800000000000000
+      internalID: 4311633393180754216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RPG7_Reload_37
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 298
+        width: 256
+        height: 175
+      alignment: 9
+      pivot: {x: 0.3063239, y: 0.6122777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e23dc7f12578280800000000000000
+      internalID: -9041167431731302876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0478c9a0f429533f90001b1460a8637
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":175.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      RPG7_Reload_0: -6286891806927796079
+      RPG7_Reload_1: -3426875324716980769
+      RPG7_Reload_10: -3874823679339234855
+      RPG7_Reload_11: -8713780191669914518
+      RPG7_Reload_12: -8035070242383147289
+      RPG7_Reload_13: -2503464512555272804
+      RPG7_Reload_14: -6129664479550034036
+      RPG7_Reload_15: -2580421655272376787
+      RPG7_Reload_16: -5028605617069195808
+      RPG7_Reload_17: -5092547843255851538
+      RPG7_Reload_18: 3163043442427329024
+      RPG7_Reload_19: 902185933691475473
+      RPG7_Reload_2: 330674087727736140
+      RPG7_Reload_20: -888728907313450525
+      RPG7_Reload_21: 8022839546065752128
+      RPG7_Reload_22: 8164210634007223406
+      RPG7_Reload_23: -766658242412882981
+      RPG7_Reload_24: -5238340346125926159
+      RPG7_Reload_25: -4078472671503639381
+      RPG7_Reload_26: -3956448283908164288
+      RPG7_Reload_27: 7728017751375702676
+      RPG7_Reload_28: 2406871145083688958
+      RPG7_Reload_29: -7855787740711191372
+      RPG7_Reload_3: -610750434233666877
+      RPG7_Reload_30: -7584400532344745627
+      RPG7_Reload_31: 7288168771730928141
+      RPG7_Reload_32: -4668806222748761460
+      RPG7_Reload_33: 2037528666685389628
+      RPG7_Reload_34: -5384472233472269393
+      RPG7_Reload_35: -8396636721949457949
+      RPG7_Reload_36: 4311633393180754216
+      RPG7_Reload_37: -9041167431731302876
+      RPG7_Reload_4: 3701856422169517930
+      RPG7_Reload_5: -6088814692766492429
+      RPG7_Reload_6: -3975240168506641118
+      RPG7_Reload_7: 327693478986115592
+      RPG7_Reload_8: 6771119686379848222
+      RPG7_Reload_9: -6100864526336339999
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

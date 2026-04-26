@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd88f407226a6d39cbe66bef4b2cb1a1, type: 3}
+  m_Name: USP
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponInfo
+  Damage: 12
+  MaxMultiplier: 1.7
+  FireRate: 5.8
+  BulletsPerShot: 1
+  RecoilPerShot: 3
+  Spread: 0.2
+  Range: 30
+  MaxAmmo: 999
+  MagazineCapacity: 15
+  ReloadTime: 3
+  IsReloadingMagazine: 1
+  CanBeTwoHanded: 1
+  Name: Usp
+  Icon: {fileID: 0}
+  Category: 0
+  MagazineIcon: {fileID: 0}
+  BulletPrefab: {fileID: 7413045587623165408, guid: 699d25c9c11fda7dabd5d14fadafa2d5, type: 3}
+  WeaponPrefab: {fileID: 5273157653878929601, guid: d12cfb04e1e3bbeb7b8f76e74fd35a18, type: 3}
