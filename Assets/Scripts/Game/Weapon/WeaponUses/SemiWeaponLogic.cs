@@ -3,6 +3,7 @@ using Game.Weapon.Base;
 using Interfaces.Weapon;
 using UnityEngine;
 using Variables.Enums.Weapons;
+using Variables.StringEnums.Attack;
 using Random = UnityEngine.Random;
 
 namespace Game.Weapon.WeaponUses
@@ -23,8 +24,16 @@ namespace Game.Weapon.WeaponUses
             var lineBullet = Instantiate(_info.BulletPrefab, startPos, Quaternion.identity);
 
             lineBullet.TryGetComponent(out IAttack attack);
-            
-            attack.LaunchProjectile(startPos,  direction, _info.Range, _info.Damage);
+
+            var attackContext = new AttackContext
+            {
+                StartPosition = startPos,
+                Direction = direction,
+                Damage = _info.Damage,
+                Range = _info.Range
+            };
+
+            attack.ActiveAttack(attackContext);
 
             InvokeOnShot();
         }

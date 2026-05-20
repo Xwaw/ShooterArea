@@ -1,0 +1,636 @@
+fileFormatVersion: 2
+guid: 190ae98d06280e55da00ee79afa81881
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2709325821131641813
+    second: NanoZombie_CrawlWalk_0
+  - first:
+      213: 1992647827829400724
+    second: NanoZombie_CrawlWalk_1
+  - first:
+      213: -6512837137778129070
+    second: NanoZombie_CrawlWalk_2
+  - first:
+      213: 3516476598586505692
+    second: NanoZombie_CrawlWalk_3
+  - first:
+      213: -8929758416790149282
+    second: NanoZombie_CrawlWalk_4
+  - first:
+      213: -8837567066563508780
+    second: NanoZombie_CrawlWalk_5
+  - first:
+      213: 8858481099500532173
+    second: NanoZombie_CrawlWalk_6
+  - first:
+      213: -8541534053003291057
+    second: NanoZombie_CrawlWalk_7
+  - first:
+      213: 3193303514429810753
+    second: NanoZombie_CrawlWalk_8
+  - first:
+      213: -5968925679360653947
+    second: NanoZombie_CrawlWalk_9
+  - first:
+      213: 1443729125188626770
+    second: NanoZombie_CrawlWalk_10
+  - first:
+      213: 7609971087497759791
+    second: NanoZombie_CrawlWalk_11
+  - first:
+      213: -4650013184729106669
+    second: NanoZombie_CrawlWalk_12
+  - first:
+      213: 7593920456452247956
+    second: NanoZombie_CrawlWalk_13
+  - first:
+      213: -104987252826828446
+    second: NanoZombie_CrawlWalk_14
+  - first:
+      213: -8153322284577799859
+    second: NanoZombie_CrawlWalk_15
+  - first:
+      213: 5847664397725854012
+    second: NanoZombie_CrawlWalk_16
+  - first:
+      213: 752951218779260057
+    second: NanoZombie_CrawlWalk_17
+  - first:
+      213: -9074353629531139145
+    second: NanoZombie_CrawlWalk_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 937
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3585dca75799520800000000000000
+      internalID: 2709325821131641813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_1
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 937
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494a93454ae47ab10800000000000000
+      internalID: 1992647827829400724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 937
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25743c23121cd95a0800000000000000
+      internalID: -6512837137778129070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 850
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9f8b7d5d80dc030800000000000000
+      internalID: 3516476598586505692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 850
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e572b252800231480800000000000000
+      internalID: -8929758416790149282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_5
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 850
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d58ace8397aa5580800000000000000
+      internalID: -8837567066563508780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 763
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1bd3130a5afea70800000000000000
+      internalID: 8858481099500532173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_7
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 763
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4616d5a800667980800000000000000
+      internalID: -8541534053003291057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_8
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 763
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1486895a0a4e05c20800000000000000
+      internalID: 3193303514429810753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585400728bd1a2da0800000000000000
+      internalID: -5968925679360653947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_10
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 676
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259e0ca7df7290410800000000000000
+      internalID: 1443729125188626770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_11
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 676
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c0c4d726c0c9960800000000000000
+      internalID: 7609971087497759791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 589
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317b65335a5d77fb0800000000000000
+      internalID: -4650013184729106669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_13
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 589
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491986bbb66036960800000000000000
+      internalID: 7593920456452247956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_14
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 589
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261105956a20b8ef0800000000000000
+      internalID: -104987252826828446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 502
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41c670949499de80800000000000000
+      internalID: -8153322284577799859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_16
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 502
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39e52899c3172150800000000000000
+      internalID: 5847664397725854012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_17
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 502
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9940988e425037a00800000000000000
+      internalID: 752951218779260057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b31581b37b611280800000000000000
+      internalID: -9074353629531139145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlWalk_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 415
+        width: 278
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f53a8497ca272cf35a88af596847431e
+      internalID: -1524670888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c0ef6c2ef951cb87d9e0641ce310aff3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":278.0,"y":87.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NanoZombie_CrawlWalk_0: 2709325821131641813
+      NanoZombie_CrawlWalk_1: 1992647827829400724
+      NanoZombie_CrawlWalk_10: 1443729125188626770
+      NanoZombie_CrawlWalk_11: 7609971087497759791
+      NanoZombie_CrawlWalk_12: -4650013184729106669
+      NanoZombie_CrawlWalk_13: 7593920456452247956
+      NanoZombie_CrawlWalk_14: -104987252826828446
+      NanoZombie_CrawlWalk_15: -8153322284577799859
+      NanoZombie_CrawlWalk_16: 5847664397725854012
+      NanoZombie_CrawlWalk_17: 752951218779260057
+      NanoZombie_CrawlWalk_18: -9074353629531139145
+      NanoZombie_CrawlWalk_19: -1524670888
+      NanoZombie_CrawlWalk_2: -6512837137778129070
+      NanoZombie_CrawlWalk_3: 3516476598586505692
+      NanoZombie_CrawlWalk_4: -8929758416790149282
+      NanoZombie_CrawlWalk_5: -8837567066563508780
+      NanoZombie_CrawlWalk_6: 8858481099500532173
+      NanoZombie_CrawlWalk_7: -8541534053003291057
+      NanoZombie_CrawlWalk_8: 3193303514429810753
+      NanoZombie_CrawlWalk_9: -5968925679360653947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,18 +1,21 @@
 using System;
 using Interfaces.Entity;
 using Unity.VisualScripting;
+using UnityEditor;
 using UnityEngine;
 
 namespace Game.Entities.Base
 {
     public class HealthController : MonoBehaviour, IDamageAble
     {
+        [SerializeField] private HurtController _hurtController;
         [SerializeField] private int _maxHealth = 100;
         public float Health { get; private set; }
         
         public event Action OnDeath;
+        public event Action OnHit;
 
-        public bool IsDead { get; private set; }
+        private bool IsDead { get; set; }
 
         private void Awake()
         {
@@ -30,9 +33,20 @@ namespace Game.Entities.Base
                 IsDead = true;
                 OnDeath?.Invoke();
                 
+                OnHit?.Invoke();
+                
                 return;
             }
             Health -= damage;
+            
+            OnHit?.Invoke();
+            
+            Debug.Log(Health);
+        }
+
+        private void OnDrawGizmos()
+        {
+            Handles.Label(transform.position, Health.ToString());
         }
     }
 }

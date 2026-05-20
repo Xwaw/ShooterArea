@@ -1,6 +1,7 @@
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
+using Variables.StringEnums.Attack;
 
 namespace Game.Weapon.Attacks
 {
@@ -24,22 +25,20 @@ namespace Game.Weapon.Attacks
             
             Destroy(gameObject, _lifeTime);
         }
-        public bool LaunchProjectile(Vector2 startPos, Vector2 direction, float range, float damage)
+        public bool ActiveAttack(AttackContext context)
         {
-            var hit = Physics2D.Raycast(startPos, direction, range);
-            
-            Debug.Log(damage);
+            var hit = Physics2D.Raycast(context.StartPosition, context.Direction, context.Range);
             
             if (hit.collider != null)
             {
                 hit.collider.TryGetComponent(out IDamageAble target);
-                target?.TakeDamage(damage);
+                target?.TakeDamage(context.Damage);
 
-                DrawLine(startPos, hit.point, damage / 70);
+                DrawLine(context.StartPosition, hit.point, context.Damage / 70);
             }
             else
             {
-                DrawLine(startPos, startPos + direction * range, damage / 70);
+                DrawLine(context.StartPosition, context.StartPosition + context.Direction * context.Range, context.Damage / 70);
             }
             
             return true;

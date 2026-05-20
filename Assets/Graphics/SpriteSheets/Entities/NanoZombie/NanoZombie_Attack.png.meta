@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: a619e5b9a18dfb645a427e21c25a8643
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1942149227050103221
+    second: NanoZombie_Attack_0
+  - first:
+      213: -1632140213651059903
+    second: NanoZombie_Attack_1
+  - first:
+      213: 6008243302164481031
+    second: NanoZombie_Attack_2
+  - first:
+      213: -4012496319983729105
+    second: NanoZombie_Attack_3
+  - first:
+      213: 5338256638422622751
+    second: NanoZombie_Attack_4
+  - first:
+      213: 7248238073844462792
+    second: NanoZombie_Attack_5
+  - first:
+      213: 6810670654194813710
+    second: NanoZombie_Attack_6
+  - first:
+      213: 782317535498888548
+    second: NanoZombie_Attack_7
+  - first:
+      213: -7960804804600199073
+    second: NanoZombie_Attack_8
+  - first:
+      213: -8099780420195264596
+    second: NanoZombie_Attack_9
+  - first:
+      213: -7419026955517850553
+    second: NanoZombie_Attack_10
+  - first:
+      213: -6688449963214972384
+    second: NanoZombie_Attack_11
+  - first:
+      213: -8332249587745355247
+    second: NanoZombie_Attack_12
+  - first:
+      213: -3441678397299413745
+    second: NanoZombie_Attack_13
+  - first:
+      213: 5665539203138618055
+    second: NanoZombie_Attack_14
+  - first:
+      213: 3995164234778938672
+    second: NanoZombie_Attack_15
+  - first:
+      213: -5793239807976968643
+    second: NanoZombie_Attack_16
+  - first:
+      213: 6703133267776018482
+    second: NanoZombie_Attack_17
+  - first:
+      213: 7638089396880995346
+    second: NanoZombie_Attack_18
+  - first:
+      213: 4821130014379781899
+    second: NanoZombie_Attack_19
+  - first:
+      213: -6762380862881629267
+    second: NanoZombie_Attack_20
+  - first:
+      213: 2398381942749579193
+    second: NanoZombie_Attack_21
+  - first:
+      213: 8458147402567954872
+    second: NanoZombie_Attack_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NanoZombie_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1782
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e01e461991c05e0800000000000000
+      internalID: -1942149227050103221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1782
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bc2b58f197959e0800000000000000
+      internalID: -1632140213651059903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1782
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70442a54371916350800000000000000
+      internalID: 6008243302164481031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1782
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26cec82bdfb058c0800000000000000
+      internalID: -4012496319983729105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1782
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f122d0d112c451a40800000000000000
+      internalID: 5338256638422622751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1516
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4f5f6102ae69460800000000000000
+      internalID: 7248238073844462792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1516
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b857120ec548e50800000000000000
+      internalID: 6810670654194813710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1516
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46568f457a95bda00800000000000000
+      internalID: 782317535498888548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1516
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f580597553a858190800000000000000
+      internalID: -7960804804600199073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1516
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7d89f4f9cc79f80800000000000000
+      internalID: -8099780420195264596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1250
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c8f49aa425a0990800000000000000
+      internalID: -7419026955517850553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1250
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ad894023add23a0800000000000000
+      internalID: -6688449963214972384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1250
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a0b866527ed5c80800000000000000
+      internalID: -8332249587745355247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1250
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d25d18bb3bc30d0800000000000000
+      internalID: -3441678397299413745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_14
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1250
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2802053e900ae40800000000000000
+      internalID: 5665539203138618055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 984
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d085944bca17730800000000000000
+      internalID: 3995164234778938672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 984
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e61eaa6174a9fa0800000000000000
+      internalID: -5793239807976968643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 984
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23894eb3130560d50800000000000000
+      internalID: 6703133267776018482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_18
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 984
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214f4cf86d1fff960800000000000000
+      internalID: 7638089396880995346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_19
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 984
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fa413643818e240800000000000000
+      internalID: 4821130014379781899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 718
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab7a001f623722a0800000000000000
+      internalID: -6762380862881629267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_21
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 718
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7cc457ba3c84120800000000000000
+      internalID: 2398381942749579193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Attack_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 718
+        width: 176
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b4fbdf30616570800000000000000
+      internalID: 8458147402567954872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 98303d8602d9482eebda16e90d89b842
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":176.0,"y":266.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NanoZombie_Attack_0: -1942149227050103221
+      NanoZombie_Attack_1: -1632140213651059903
+      NanoZombie_Attack_10: -7419026955517850553
+      NanoZombie_Attack_11: -6688449963214972384
+      NanoZombie_Attack_12: -8332249587745355247
+      NanoZombie_Attack_13: -3441678397299413745
+      NanoZombie_Attack_14: 5665539203138618055
+      NanoZombie_Attack_15: 3995164234778938672
+      NanoZombie_Attack_16: -5793239807976968643
+      NanoZombie_Attack_17: 6703133267776018482
+      NanoZombie_Attack_18: 7638089396880995346
+      NanoZombie_Attack_19: 4821130014379781899
+      NanoZombie_Attack_2: 6008243302164481031
+      NanoZombie_Attack_20: -6762380862881629267
+      NanoZombie_Attack_21: 2398381942749579193
+      NanoZombie_Attack_22: 8458147402567954872
+      NanoZombie_Attack_3: -4012496319983729105
+      NanoZombie_Attack_4: 5338256638422622751
+      NanoZombie_Attack_5: 7248238073844462792
+      NanoZombie_Attack_6: 6810670654194813710
+      NanoZombie_Attack_7: 782317535498888548
+      NanoZombie_Attack_8: -7960804804600199073
+      NanoZombie_Attack_9: -8099780420195264596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

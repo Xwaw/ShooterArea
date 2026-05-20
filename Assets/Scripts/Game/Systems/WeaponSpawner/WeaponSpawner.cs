@@ -10,13 +10,15 @@ namespace Game.Systems.WeaponSpawner
     
     public class WeaponSpawner : MonoBehaviour
     {
+        [SerializeField] private Transform _playerArmsTransform;
+        
         private Dictionary<int, WeaponEntry> _weapons = new();
 
         private void Start()
         {
             foreach (var weaponDef in GameBootstrap.Registry.ItemPrefabs)
             {
-                var instance = Instantiate(weaponDef.Prefab);
+                var instance = Instantiate(weaponDef.Prefab, _playerArmsTransform);
                 instance.SetActive(false);
 
                 var entry = new WeaponEntry

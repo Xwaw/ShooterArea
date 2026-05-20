@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: e04438649f636538491906922abc3edc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1457444309283130549
+    second: NanoZombie_Idle_0
+  - first:
+      213: -6849083349635566457
+    second: NanoZombie_Idle_1
+  - first:
+      213: 7708614322053509654
+    second: NanoZombie_Idle_2
+  - first:
+      213: -5396648898011749226
+    second: NanoZombie_Idle_3
+  - first:
+      213: 4057955495785163922
+    second: NanoZombie_Idle_4
+  - first:
+      213: -2556844257990040062
+    second: NanoZombie_Idle_5
+  - first:
+      213: -8317057685160610410
+    second: NanoZombie_Idle_6
+  - first:
+      213: 8318347600668426928
+    second: NanoZombie_Idle_7
+  - first:
+      213: -2813660981748796627
+    second: NanoZombie_Idle_8
+  - first:
+      213: 1231977283255682900
+    second: NanoZombie_Idle_9
+  - first:
+      213: -8926824405011815475
+    second: NanoZombie_Idle_10
+  - first:
+      213: 4337103270031561898
+    second: NanoZombie_Idle_11
+  - first:
+      213: -8674632556029683413
+    second: NanoZombie_Idle_12
+  - first:
+      213: -3572309500343135004
+    second: NanoZombie_Idle_13
+  - first:
+      213: -8826354745617891880
+    second: NanoZombie_Idle_14
+  - first:
+      213: 2034678286049047045
+    second: NanoZombie_Idle_15
+  - first:
+      213: 8811626981689806720
+    second: NanoZombie_Idle_16
+  - first:
+      213: 5163567696179688243
+    second: NanoZombie_Idle_17
+  - first:
+      213: -6362305841872393389
+    second: NanoZombie_Idle_18
+  - first:
+      213: 4036583344965778705
+    second: NanoZombie_Idle_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NanoZombie_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 791
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43b3416f1e16cbe0800000000000000
+      internalID: -1457444309283130549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 791
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784fde34bfa23f0a0800000000000000
+      internalID: -6849083349635566457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 791
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fc7842ef7afa60800000000000000
+      internalID: 7708614322053509654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 791
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694a1808b604b15b0800000000000000
+      internalID: -5396648898011749226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 791
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c6e900601c05830800000000000000
+      internalID: 4057955495785163922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206a180b1b3448cd0800000000000000
+      internalID: -2556844257990040062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 558
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b19bd910e39c80800000000000000
+      internalID: -8317057685160610410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 558
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b280100215b07370800000000000000
+      internalID: 8318347600668426928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 558
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d237c789e3ed3f8d0800000000000000
+      internalID: -2813660981748796627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 558
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4574ec3dfccd81110800000000000000
+      internalID: 1231977283255682900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 325
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3abfeff7c8d1480800000000000000
+      internalID: -8926824405011815475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 325
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa49a64f17c703c30800000000000000
+      internalID: 4337103270031561898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 325
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29dfc486a38d9780800000000000000
+      internalID: -8674632556029683413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 325
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e45b44bf6b9c6ec0800000000000000
+      internalID: -3572309500343135004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 325
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddbcd57f1d728580800000000000000
+      internalID: -8826354745617891880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 92
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5027728fe11ac3c10800000000000000
+      internalID: 2034678286049047045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 92
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f4ed8cd00394a70800000000000000
+      internalID: 8811626981689806720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 92
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333f870467da8a740800000000000000
+      internalID: 5163567696179688243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 92
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35badc6bb8c84b7a0800000000000000
+      internalID: -6362305841872393389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 92
+        width: 86
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d71fe5a23d40830800000000000000
+      internalID: 4036583344965778705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 112221e3b538c28edb255456cd14ba48
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":86.0,"y":233.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NanoZombie_Idle_0: -1457444309283130549
+      NanoZombie_Idle_1: -6849083349635566457
+      NanoZombie_Idle_10: -8926824405011815475
+      NanoZombie_Idle_11: 4337103270031561898
+      NanoZombie_Idle_12: -8674632556029683413
+      NanoZombie_Idle_13: -3572309500343135004
+      NanoZombie_Idle_14: -8826354745617891880
+      NanoZombie_Idle_15: 2034678286049047045
+      NanoZombie_Idle_16: 8811626981689806720
+      NanoZombie_Idle_17: 5163567696179688243
+      NanoZombie_Idle_18: -6362305841872393389
+      NanoZombie_Idle_19: 4036583344965778705
+      NanoZombie_Idle_2: 7708614322053509654
+      NanoZombie_Idle_3: -5396648898011749226
+      NanoZombie_Idle_4: 4057955495785163922
+      NanoZombie_Idle_5: -2556844257990040062
+      NanoZombie_Idle_6: -8317057685160610410
+      NanoZombie_Idle_7: 8318347600668426928
+      NanoZombie_Idle_8: -2813660981748796627
+      NanoZombie_Idle_9: 1231977283255682900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

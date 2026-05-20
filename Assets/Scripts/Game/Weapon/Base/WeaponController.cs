@@ -64,6 +64,7 @@ namespace Game.Weapon.Base
         {
             ActiveWeapon?.WeaponLogic.StopFire();
         }
+
         private void Reload()
         {
             ActiveWeapon?.WeaponLogic.TryReload();

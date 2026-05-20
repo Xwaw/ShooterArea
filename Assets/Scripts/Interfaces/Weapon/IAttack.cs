@@ -1,10 +1,11 @@
 using System;
 using UnityEngine;
+using Variables.StringEnums.Attack;
 
 namespace Interfaces.Weapon
 {
     public interface IAttack
     {
-        bool LaunchProjectile(Vector2 startPos, Vector2 direction, float range, float damage);
+        bool ActiveAttack(AttackContext context);
     }
 }

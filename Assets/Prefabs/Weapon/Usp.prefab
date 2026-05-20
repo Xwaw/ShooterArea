@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8942551526419639503}
   - component: {fileID: 8617455074349950966}
   - component: {fileID: 7541654567291756044}
-  - component: {fileID: 6447228386456210075}
+  - component: {fileID: 2075987392622560669}
   m_Layer: 0
   m_Name: Render
   m_TagString: Untagged
@@ -115,7 +115,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &6447228386456210075
+--- !u!114 &2075987392622560669
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -126,7 +126,8 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e74cd11b20dda18fdbe41bd8b777ed82, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WeaponAnimatorController
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.Animations.WeaponAnimatorController
+  Animator: {fileID: 7541654567291756044}
 --- !u!1 &1232328870414616684
 GameObject:
   m_ObjectHideFlags: 0
@@ -205,4 +206,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponLogic
   _info: {fileID: 11400000, guid: 7df71a894e1ffb27584dedb2b6c1bf8e, type: 2}
   _barrelPos: {fileID: 6095943396073439263}
-  _animator: {fileID: 6447228386456210075}
+  _animator: {fileID: 2075987392622560669}

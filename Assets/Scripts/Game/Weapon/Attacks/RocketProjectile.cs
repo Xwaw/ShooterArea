@@ -2,6 +2,7 @@ using System;
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
+using Variables.StringEnums.Attack;
 
 namespace Game.Weapon.Attacks
 {
@@ -19,14 +20,14 @@ namespace Game.Weapon.Attacks
             _rigidbody = GetComponent<Rigidbody2D>();
         }
 
-        public bool LaunchProjectile(Vector2 startPos, Vector2 direction, float range, float damage)
+        public bool ActiveAttack(AttackContext context)
         {
-            _rigidbody.linearVelocity = direction.normalized * _projectileSpeed;
+            _rigidbody.linearVelocity = context.Direction.normalized * _projectileSpeed;
             
-            var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+            var angle = Mathf.Atan2(context.Direction.y, context.Direction.x) * Mathf.Rad2Deg;
             transform.rotation = Quaternion.Euler(0,0,angle);
             
-            Destroy(gameObject, range / _projectileSpeed);
+            Destroy(gameObject, context.Range / _projectileSpeed);
 
             return true;
         }

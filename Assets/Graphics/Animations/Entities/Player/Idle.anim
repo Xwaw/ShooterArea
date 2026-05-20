@@ -1,0 +1,518 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Idle
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0, y: 0, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 0.023, y: 0.799, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.26666668
+        value: {x: 0.009, y: 0.799, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.7
+        value: {x: 0.009, y: 0.799, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 1.0333333
+        value: {x: 0.025, y: 0.799, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: ArmsPivot
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 4819230105128422624, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.016666668
+      value: {fileID: 5418657083354288630, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.05
+      value: {fileID: -6825225319370425517, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.06666667
+      value: {fileID: -5750291120016445352, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.1
+      value: {fileID: 2034419934, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.11666667
+      value: {fileID: -54227254, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.15
+      value: {fileID: 2049023380, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.16666667
+      value: {fileID: 1310424835, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.2
+      value: {fileID: 838683599, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.21666667
+      value: {fileID: -1471075285, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.23333333
+      value: {fileID: 1038741587, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.26666668
+      value: {fileID: 923016284, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.28333333
+      value: {fileID: 2021126962, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.31666666
+      value: {fileID: -2005044176, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.33333334
+      value: {fileID: 1545733690, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.36666667
+      value: {fileID: -1994825009, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.38333333
+      value: {fileID: -1816700397, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.41666666
+      value: {fileID: -2138176138, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.43333334
+      value: {fileID: -672793641, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.45
+      value: {fileID: -1349277998, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.48333332
+      value: {fileID: -1893283880, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.5
+      value: {fileID: 12116737, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.53333336
+      value: {fileID: 1637225834, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.55
+      value: {fileID: 34806886, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.5833333
+      value: {fileID: 816040667, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.6
+      value: {fileID: -1211547071, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.6333333
+      value: {fileID: 339483779, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.65
+      value: {fileID: -195454705, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.6666667
+      value: {fileID: -395272290, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.7
+      value: {fileID: 1147598868, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.71666664
+      value: {fileID: 1761013510, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.75
+      value: {fileID: -1187054473, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.76666665
+      value: {fileID: -1994700743, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.8
+      value: {fileID: 1145889564, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.81666666
+      value: {fileID: -403133406, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.85
+      value: {fileID: 2021957940, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.8666667
+      value: {fileID: -829361490, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.8833333
+      value: {fileID: -915228802, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.9166667
+      value: {fileID: -1134025044, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.93333334
+      value: {fileID: -2086984236, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.96666664
+      value: {fileID: -2003340007, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 0.98333335
+      value: {fileID: 1541531158, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.0166667
+      value: {fileID: -334023673, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.0333333
+      value: {fileID: 736470759, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.0666667
+      value: {fileID: -1385808043, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.0833334
+      value: {fileID: -1173763539, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.1
+      value: {fileID: 934513541, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.1333333
+      value: {fileID: 1358345516, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.15
+      value: {fileID: -2132592378, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.1833333
+      value: {fileID: 516225704, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.2
+      value: {fileID: 1100886529, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.2333333
+      value: {fileID: 1748923505, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.25
+      value: {fileID: 1201867812, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.2833333
+      value: {fileID: 600736537, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - time: 1.3
+      value: {fileID: -40196057, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+    flags: 2
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 1024353952
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 0
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    pptrCurveMapping:
+    - {fileID: 4819230105128422624, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 5418657083354288630, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -6825225319370425517, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -5750291120016445352, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 2034419934, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -54227254, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 2049023380, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1310424835, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 838683599, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1471075285, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1038741587, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 923016284, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 2021126962, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -2005044176, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1545733690, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1994825009, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1816700397, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -2138176138, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -672793641, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1349277998, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1893283880, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 12116737, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1637225834, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 34806886, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 816040667, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1211547071, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 339483779, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -195454705, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -395272290, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1147598868, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1761013510, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1187054473, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1994700743, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1145889564, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -403133406, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 2021957940, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -829361490, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -915228802, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1134025044, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -2086984236, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -2003340007, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1541531158, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -334023673, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 736470759, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1385808043, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -1173763539, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 934513541, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1358345516, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -2132592378, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 516225704, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1100886529, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1748923505, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 1201867812, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: 600736537, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+    - {fileID: -40196057, guid: baa2007b1d38d32898adffa385909f6a, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1.3166666
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: 
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: 
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: 
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.023
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.26666668
+        value: 0.009
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.7
+        value: 0.009
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1.0333333
+        value: 0.025
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.x
+    path: ArmsPivot
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.799
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.26666668
+        value: 0.799
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.7
+        value: 0.799
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1.0333333
+        value: 0.799
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.y
+    path: ArmsPivot
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.26666668
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.7
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1.0333333
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalPosition.z
+    path: ArmsPivot
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 1
+  m_HasMotionFloatCurves: 0
+  m_Events: []

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 00712f0e82a82a995bcefadb298e4a8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -748561628921308521
+    second: NanoZombie_CrawlAttack_0
+  - first:
+      213: -3787037566513599155
+    second: NanoZombie_CrawlAttack_1
+  - first:
+      213: -7675423995666175319
+    second: NanoZombie_CrawlAttack_2
+  - first:
+      213: -3444787048891293958
+    second: NanoZombie_CrawlAttack_3
+  - first:
+      213: 8594678246646468616
+    second: NanoZombie_CrawlAttack_4
+  - first:
+      213: 8591481628284595447
+    second: NanoZombie_CrawlAttack_5
+  - first:
+      213: -3385573105030028528
+    second: NanoZombie_CrawlAttack_6
+  - first:
+      213: -5849800532335380865
+    second: NanoZombie_CrawlAttack_7
+  - first:
+      213: -6554179033502435835
+    second: NanoZombie_CrawlAttack_8
+  - first:
+      213: -7162442747016728781
+    second: NanoZombie_CrawlAttack_9
+  - first:
+      213: -4684283621383921626
+    second: NanoZombie_CrawlAttack_10
+  - first:
+      213: 914968290511230473
+    second: NanoZombie_CrawlAttack_11
+  - first:
+      213: -7128103119715005422
+    second: NanoZombie_CrawlAttack_12
+  - first:
+      213: -1046640152940477222
+    second: NanoZombie_CrawlAttack_13
+  - first:
+      213: 4916892280272676799
+    second: NanoZombie_CrawlAttack_14
+  - first:
+      213: 6998876420138186691
+    second: NanoZombie_CrawlAttack_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a58af1a239c95f0800000000000000
+      internalID: -748561628921308521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_1
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 936
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4da5e8d56db17bc0800000000000000
+      internalID: -3787037566513599155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_2
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 936
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaeec5ca8a6b7590800000000000000
+      internalID: -7675423995666175319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 848
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afed7f72e68a130d0800000000000000
+      internalID: -3444787048891293958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 848
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800d32a245e664770800000000000000
+      internalID: 8594678246646468616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_5
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 848
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fca23475031b3770800000000000000
+      internalID: 8591481628284595447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 760
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013a191d2370401d0800000000000000
+      internalID: -3385573105030028528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_7
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 760
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76324fc86551dea0800000000000000
+      internalID: -5849800532335380865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_8
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 760
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50636c105e0ea05a0800000000000000
+      internalID: -6554179033502435835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33faef31544e99c90800000000000000
+      internalID: -7162442747016728781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_10
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 672
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6202b306dd41efeb0800000000000000
+      internalID: -4684283621383921626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_11
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 672
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9061ba000de92bc00800000000000000
+      internalID: 914968290511230473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 584
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c880b9af3e31d90800000000000000
+      internalID: -7128103119715005422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_13
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 584
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4825483569971f0800000000000000
+      internalID: -1046640152940477222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_14
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 584
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb763846a7f4c3440800000000000000
+      internalID: 4916892280272676799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NanoZombie_CrawlAttack_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 270
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7b131c501012160800000000000000
+      internalID: 6998876420138186691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: acc68a87cb051a92396bb814f8f4439f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":270.0,"y":88.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NanoZombie_CrawlAttack_0: -748561628921308521
+      NanoZombie_CrawlAttack_1: -3787037566513599155
+      NanoZombie_CrawlAttack_10: -4684283621383921626
+      NanoZombie_CrawlAttack_11: 914968290511230473
+      NanoZombie_CrawlAttack_12: -7128103119715005422
+      NanoZombie_CrawlAttack_13: -1046640152940477222
+      NanoZombie_CrawlAttack_14: 4916892280272676799
+      NanoZombie_CrawlAttack_15: 6998876420138186691
+      NanoZombie_CrawlAttack_2: -7675423995666175319
+      NanoZombie_CrawlAttack_3: -3444787048891293958
+      NanoZombie_CrawlAttack_4: 8594678246646468616
+      NanoZombie_CrawlAttack_5: 8591481628284595447
+      NanoZombie_CrawlAttack_6: -3385573105030028528
+      NanoZombie_CrawlAttack_7: -5849800532335380865
+      NanoZombie_CrawlAttack_8: -6554179033502435835
+      NanoZombie_CrawlAttack_9: -7162442747016728781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

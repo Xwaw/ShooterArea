@@ -15,6 +15,6 @@ MonoBehaviour:
   ID: 2
   Name: Laser Gun
   Description: Hold to take more damage
-  Icon: {fileID: -161596656952658824, guid: 900d9e6d8d8cefd86badb133a97d7821, type: 3}
+  Icon: {fileID: -1796033823884457378, guid: bc9514ea116d688eba7bbf107e93b47d, type: 3}
   Value: 1
   Type: 0

@@ -11,8 +11,6 @@ namespace UI
 {
     public class PlayerHUD : MonoBehaviour
     {
-        /*
-        
         private VisualElement _document;
         private readonly string[] _containerNames = {"HealthValue", "HealthBar", "WeaponName", "AmmoValue"};
         
@@ -38,15 +36,16 @@ namespace UI
             _ammoValue = _document.Query<Label>(_containerNames[3]);
         }
         
-        private void LateUpdate()
+        private void Update()
         {
+            if(_weaponEntry == null || _weaponEntry.ActiveWeapon == null) return;
+            if(_healthController == null) return;
+            
             _ammoValue.text = _weaponEntry.ActiveWeapon.WeaponLogic.CurrentAmmo + " / " +
                               _weaponEntry.ActiveWeapon.WeaponLogic.MagazineCurrentAmmo;
 
             _healthLabel.text = _healthController.Health + "%";
             _healthBar.style.width = Length.Percent((_healthController.Health / 130f) * 100);
         }
-        
-        */
     }
 }

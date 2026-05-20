@@ -280,12 +280,12 @@ TextureImporter:
       name: MELEE_ElectricSword_0
       rect:
         serializedVersion: 2
-        x: 121
-        y: 3882
-        width: 99
-        height: 163
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46622345, y: 0.5515789}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -302,12 +302,12 @@ TextureImporter:
       name: MELEE_ElectricSword_1
       rect:
         serializedVersion: 2
-        x: 529
-        y: 3880
-        width: 107
-        height: 160
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46617553, y: 0.5489273}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,12 +324,12 @@ TextureImporter:
       name: MELEE_ElectricSword_2
       rect:
         serializedVersion: 2
-        x: 914
-        y: 3877
-        width: 140
-        height: 138
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46729806, y: 0.551626}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -346,12 +346,12 @@ TextureImporter:
       name: MELEE_ElectricSword_3
       rect:
         serializedVersion: 2
-        x: 1293
-        y: 3862
-        width: 170
-        height: 82
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46636847, y: 0.5513964}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -368,12 +368,12 @@ TextureImporter:
       name: MELEE_ElectricSword_4
       rect:
         serializedVersion: 2
-        x: 1805
+        x: 1664
         y: 3744
-        width: 135
-        height: 200
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46774584, y: 0.5489072}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -390,12 +390,12 @@ TextureImporter:
       name: MELEE_ElectricSword_5
       rect:
         serializedVersion: 2
-        x: 2269
-        y: 3777
-        width: 221
-        height: 181
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4673949, y: 0.55168706}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,12 +412,12 @@ TextureImporter:
       name: MELEE_ElectricSword_6
       rect:
         serializedVersion: 2
-        x: 2684
-        y: 3912
-        width: 206
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46697527, y: 0.5493955}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -434,12 +434,12 @@ TextureImporter:
       name: MELEE_ElectricSword_7
       rect:
         serializedVersion: 2
-        x: 3040
-        y: 3925
-        width: 177
-        height: 156
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46569413, y: 0.55150324}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -456,12 +456,12 @@ TextureImporter:
       name: MELEE_ElectricSword_8
       rect:
         serializedVersion: 2
-        x: 3442
-        y: 3922
-        width: 149
-        height: 144
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 3744
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46691424, y: 0.5526144}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -478,12 +478,12 @@ TextureImporter:
       name: MELEE_ElectricSword_9
       rect:
         serializedVersion: 2
-        x: 110
-        y: 3569
-        width: 151
-        height: 131
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46705577, y: 0.5522031}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -500,12 +500,12 @@ TextureImporter:
       name: MELEE_ElectricSword_10
       rect:
         serializedVersion: 2
-        x: 526
-        y: 3568
-        width: 151
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46519324, y: 0.552552}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -522,12 +522,12 @@ TextureImporter:
       name: MELEE_ElectricSword_11
       rect:
         serializedVersion: 2
-        x: 942
-        y: 3568
-        width: 150
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4645148, y: 0.5528606}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -544,12 +544,12 @@ TextureImporter:
       name: MELEE_ElectricSword_12
       rect:
         serializedVersion: 2
-        x: 1328
-        y: 3573
-        width: 162
-        height: 83
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46482673, y: 0.5538115}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -566,12 +566,12 @@ TextureImporter:
       name: MELEE_ElectricSword_13
       rect:
         serializedVersion: 2
-        x: 1724
-        y: 3580
-        width: 172
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1664
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46525955, y: 0.55133057}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -588,12 +588,12 @@ TextureImporter:
       name: MELEE_ElectricSword_14
       rect:
         serializedVersion: 2
-        x: 2121
-        y: 3581
-        width: 172
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4364448, y: 0.5494593}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -610,12 +610,12 @@ TextureImporter:
       name: MELEE_ElectricSword_15
       rect:
         serializedVersion: 2
-        x: 2529
-        y: 3576
-        width: 177
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.41946703, y: 0.53895015}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -632,12 +632,12 @@ TextureImporter:
       name: MELEE_ElectricSword_16
       rect:
         serializedVersion: 2
-        x: 2943
-        y: 3575
-        width: 175
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4138289, y: 0.53742427}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -654,12 +654,12 @@ TextureImporter:
       name: MELEE_ElectricSword_17
       rect:
         serializedVersion: 2
-        x: 3360
-        y: 3577
-        width: 177
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 3392
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4104262, y: 0.5414873}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -676,12 +676,12 @@ TextureImporter:
       name: MELEE_ElectricSword_18
       rect:
         serializedVersion: 2
-        x: 38
-        y: 3230
-        width: 194
-        height: 127
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46514037, y: 0.55465144}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -698,12 +698,12 @@ TextureImporter:
       name: MELEE_ElectricSword_19
       rect:
         serializedVersion: 2
-        x: 529
-        y: 3221
-        width: 218
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46570617, y: 0.55161977}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -720,12 +720,12 @@ TextureImporter:
       name: MELEE_ElectricSword_20
       rect:
         serializedVersion: 2
-        x: 1020
-        y: 3077
-        width: 229
-        height: 163
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46810824, y: 0.5494038}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -742,12 +742,12 @@ TextureImporter:
       name: MELEE_ElectricSword_21
       rect:
         serializedVersion: 2
-        x: 1294
-        y: 3106
-        width: 212
-        height: 134
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4658919, y: 0.55132985}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -764,12 +764,12 @@ TextureImporter:
       name: MELEE_ElectricSword_22
       rect:
         serializedVersion: 2
-        x: 1695
-        y: 3141
-        width: 168
-        height: 127
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1664
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4657631, y: 0.5515192}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -786,12 +786,12 @@ TextureImporter:
       name: MELEE_ElectricSword_23
       rect:
         serializedVersion: 2
-        x: 2136
-        y: 3185
-        width: 143
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4662769, y: 0.5503887}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -808,12 +808,12 @@ TextureImporter:
       name: MELEE_ElectricSword_24
       rect:
         serializedVersion: 2
-        x: 2598
-        y: 3185
-        width: 98
-        height: 160
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46586493, y: 0.55089086}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -830,12 +830,12 @@ TextureImporter:
       name: MELEE_ElectricSword_25
       rect:
         serializedVersion: 2
-        x: 3024
-        y: 3188
-        width: 88
-        height: 164
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46578863, y: 0.55002457}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -852,12 +852,12 @@ TextureImporter:
       name: MELEE_ElectricSword_26
       rect:
         serializedVersion: 2
-        x: 3438
-        y: 3188
-        width: 90
-        height: 163
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 3040
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46602395, y: 0.5499677}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -874,12 +874,12 @@ TextureImporter:
       name: MELEE_ElectricSword_27
       rect:
         serializedVersion: 2
-        x: 110
-        y: 2833
-        width: 90
-        height: 161
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46620458, y: 0.55031514}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -896,12 +896,12 @@ TextureImporter:
       name: MELEE_ElectricSword_28
       rect:
         serializedVersion: 2
-        x: 497
-        y: 2834
-        width: 127
-        height: 138
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46780837, y: 0.55191875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -918,12 +918,12 @@ TextureImporter:
       name: MELEE_ElectricSword_29
       rect:
         serializedVersion: 2
-        x: 1702
-        y: 2871
-        width: 229
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46716514, y: 0.5520637}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -940,12 +940,12 @@ TextureImporter:
       name: MELEE_ElectricSword_30
       rect:
         serializedVersion: 2
-        x: 2095
-        y: 2867
-        width: 185
-        height: 97
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46657592, y: 0.55323654}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -962,12 +962,12 @@ TextureImporter:
       name: MELEE_ElectricSword_31
       rect:
         serializedVersion: 2
-        x: 2496
-        y: 2856
-        width: 200
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1664
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46545175, y: 0.55206645}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -984,12 +984,12 @@ TextureImporter:
       name: MELEE_ElectricSword_32
       rect:
         serializedVersion: 2
-        x: 2566
-        y: 2931
-        width: 34
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4676895, y: 0.5541021}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1006,12 +1006,12 @@ TextureImporter:
       name: MELEE_ElectricSword_33
       rect:
         serializedVersion: 2
-        x: 898
-        y: 2840
-        width: 150
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46725464, y: 0.5543053}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1028,12 +1028,12 @@ TextureImporter:
       name: MELEE_ElectricSword_34
       rect:
         serializedVersion: 2
-        x: 1437
-        y: 2811
-        width: 178
-        height: 105
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46603394, y: 0.55309504}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1050,12 +1050,12 @@ TextureImporter:
       name: MELEE_ElectricSword_35
       rect:
         serializedVersion: 2
-        x: 2914
-        y: 2844
-        width: 198
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 2688
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46674582, y: 0.55253184}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1072,12 +1072,12 @@ TextureImporter:
       name: MELEE_ElectricSword_36
       rect:
         serializedVersion: 2
-        x: 3338
-        y: 2841
-        width: 190
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46732396, y: 0.5528613}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1094,12 +1094,12 @@ TextureImporter:
       name: MELEE_ElectricSword_37
       rect:
         serializedVersion: 2
-        x: 10
-        y: 2493
-        width: 190
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4671305, y: 0.55313736}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1116,12 +1116,12 @@ TextureImporter:
       name: MELEE_ElectricSword_38
       rect:
         serializedVersion: 2
-        x: 425
-        y: 2504
-        width: 191
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4689023, y: 0.55333084}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1138,12 +1138,12 @@ TextureImporter:
       name: MELEE_ElectricSword_39
       rect:
         serializedVersion: 2
-        x: 849
-        y: 2496
-        width: 183
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46859625, y: 0.5533912}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1160,12 +1160,12 @@ TextureImporter:
       name: MELEE_ElectricSword_40
       rect:
         serializedVersion: 2
-        x: 1299
-        y: 2471
-        width: 149
-        height: 158
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1664
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.41336793, y: 0.36799}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1182,12 +1182,12 @@ TextureImporter:
       name: MELEE_ElectricSword_41
       rect:
         serializedVersion: 2
-        x: 1760
-        y: 2460
-        width: 183
-        height: 205
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46699053, y: 0.5521975}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1204,12 +1204,12 @@ TextureImporter:
       name: MELEE_ElectricSword_42
       rect:
         serializedVersion: 2
-        x: 2251
-        y: 2414
-        width: 177
-        height: 154
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.4668673, y: 0.5509262}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1226,12 +1226,12 @@ TextureImporter:
       name: MELEE_ElectricSword_43
       rect:
         serializedVersion: 2
-        x: 2650
-        y: 2397
-        width: 154
-        height: 143
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46673876, y: 0.55041504}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1248,12 +1248,12 @@ TextureImporter:
       name: MELEE_ElectricSword_44
       rect:
         serializedVersion: 2
-        x: 3000
-        y: 2459
-        width: 165
-        height: 169
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 2336
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46617654, y: 0.55151993}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1270,12 +1270,12 @@ TextureImporter:
       name: MELEE_ElectricSword_45
       rect:
         serializedVersion: 2
-        x: 3464
-        y: 2459
-        width: 183
-        height: 178
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46513984, y: 0.55081457}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1292,12 +1292,12 @@ TextureImporter:
       name: MELEE_ElectricSword_46
       rect:
         serializedVersion: 2
-        x: 171
-        y: 2043
-        width: 135
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 416
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46669066, y: 0.5515095}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1314,12 +1314,12 @@ TextureImporter:
       name: MELEE_ElectricSword_47
       rect:
         serializedVersion: 2
-        x: 302
-        y: 2122
-        width: 21
-        height: 86
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 832
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46653074, y: 0.5530825}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1336,12 +1336,12 @@ TextureImporter:
       name: MELEE_ElectricSword_48
       rect:
         serializedVersion: 2
-        x: 469
-        y: 2052
-        width: 211
-        height: 132
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1248
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46413743, y: 0.5510809}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1358,12 +1358,12 @@ TextureImporter:
       name: MELEE_ElectricSword_49
       rect:
         serializedVersion: 2
-        x: 874
-        y: 2113
-        width: 168
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1664
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46518883, y: 0.5517814}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1380,12 +1380,12 @@ TextureImporter:
       name: MELEE_ElectricSword_50
       rect:
         serializedVersion: 2
-        x: 1306
-        y: 2122
-        width: 149
-        height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2080
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46702752, y: 0.5532622}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1402,12 +1402,12 @@ TextureImporter:
       name: MELEE_ElectricSword_51
       rect:
         serializedVersion: 2
-        x: 1747
-        y: 2133
-        width: 119
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2496
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46663138, y: 0.55239034}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1424,12 +1424,12 @@ TextureImporter:
       name: MELEE_ElectricSword_52
       rect:
         serializedVersion: 2
-        x: 2182
-        y: 2137
-        width: 98
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2912
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46693185, y: 0.5522128}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1446,12 +1446,12 @@ TextureImporter:
       name: MELEE_ElectricSword_53
       rect:
         serializedVersion: 2
-        x: 2610
-        y: 2138
-        width: 86
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3328
+        y: 1984
+        width: 416
+        height: 352
+      alignment: 9
+      pivot: {x: 0.46648523, y: 0.5511253}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1464,143 +1464,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_54
-      rect:
-        serializedVersion: 2
-        x: 3034
-        y: 2125
-        width: 78
-        height: 168
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8909f0e5854183aa0800000000000000
-      internalID: -6181168118798249832
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_55
-      rect:
-        serializedVersion: 2
-        x: 3446
-        y: 2123
-        width: 97
-        height: 164
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 53f267526e909c840800000000000000
-      internalID: 5244734125125283637
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_56
-      rect:
-        serializedVersion: 2
-        x: 899
-        y: 2098
-        width: 19
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1f6b61ac4264107d0800000000000000
-      internalID: -2954002756755081487
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_57
-      rect:
-        serializedVersion: 2
-        x: 649
-        y: 2077
-        width: 33
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79e03424c817b4350800000000000000
-      internalID: 6002015775622368919
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_58
-      rect:
-        serializedVersion: 2
-        x: 683
-        y: 2070
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92e60c2d7f56725e0800000000000000
-      internalID: -1934465399865184727
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MELEE_ElectricSword_59
-      rect:
-        serializedVersion: 2
-        x: 517
-        y: 2035
-        width: 129
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 21f49112ec3b59fe0800000000000000
-      internalID: -1182841629214945518
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7e18837fae198348e809d7e9c971435b
     internalID: 0
     vertices: []
     indices: 
@@ -1608,7 +1476,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":416.0,"y":352.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       MELEE_ElectricSword_0: 8505785766439054085
       MELEE_ElectricSword_1: -1319352866322168256
@@ -1660,12 +1530,6 @@ TextureImporter:
       MELEE_ElectricSword_51: -6316071455042155562
       MELEE_ElectricSword_52: 7926636087129059858
       MELEE_ElectricSword_53: -7944105519061648479
-      MELEE_ElectricSword_54: -6181168118798249832
-      MELEE_ElectricSword_55: 5244734125125283637
-      MELEE_ElectricSword_56: -2954002756755081487
-      MELEE_ElectricSword_57: 6002015775622368919
-      MELEE_ElectricSword_58: -1934465399865184727
-      MELEE_ElectricSword_59: -1182841629214945518
       MELEE_ElectricSword_6: 2502695881716408567
       MELEE_ElectricSword_7: 7588549219822167962
       MELEE_ElectricSword_8: -1357090205551276809

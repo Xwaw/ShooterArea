@@ -1,6 +1,10 @@
+using System;
 using Game.Weapon.Base;
 using Interfaces.Weapon;
+using UnityEditor;
 using UnityEngine;
+using Variables.StringEnums.Attack;
+using Random = UnityEngine.Random;
 
 namespace Game.Weapon.WeaponUses
 {
@@ -23,7 +27,11 @@ namespace Game.Weapon.WeaponUses
 
         public override void StopFire()
         {
-            if(!CanFire()) return;
+            if(!CanFire())
+            {
+                _chargeLevel = 0;
+                return;
+            }
             
             if(_chargeLevel <= 1) _chargeLevel = 1;
             
@@ -37,10 +45,25 @@ namespace Game.Weapon.WeaponUses
             var lineBullet = Instantiate(_info.BulletPrefab, startPos, Quaternion.identity);
 
             lineBullet.TryGetComponent(out IAttack attack);
-            attack.LaunchProjectile(startPos,  direction, _info.Range * _chargeLevel, _info.Damage * _chargeLevel);
+            
+            var attackContext = new AttackContext
+            {
+                StartPosition = startPos,
+                Direction = direction,
+                Damage = _info.Damage * _chargeLevel,
+                Range = _info.Range,
+            };
+
+            attack.ActiveAttack(attackContext);
             
             InvokeOnShot();
             
+            _chargeLevel = 0;
+        }
+
+        public override void TryReload()
+        {
+            base.TryReload();
             _chargeLevel = 0;
         }
     }

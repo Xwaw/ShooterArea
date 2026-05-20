@@ -127,6 +127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e74cd11b20dda18fdbe41bd8b777ed82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.Graphics.WeaponAnimatorController
+  Animator: {fileID: 5782046467266071620}
 --- !u!1 &1232328870414616684
 GameObject:
   m_ObjectHideFlags: 0

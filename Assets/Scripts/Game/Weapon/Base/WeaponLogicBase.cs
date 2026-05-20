@@ -12,13 +12,11 @@ namespace Game.Weapon.Base
     {
         [SerializeField] protected WeaponInfo _info;
         [SerializeField] protected Transform _barrelPos;
-        [SerializeField] protected WeaponAnimatorController _animator;
-
         public event Action WeaponShot;
 
-        public int CurrentAmmo { get; protected set; } = 500;
-        public int MagazineCurrentAmmo { get; protected set;} 
-        protected float _nextFireTime;
+        public int CurrentAmmo { get; private set; } = 500;
+        public int MagazineCurrentAmmo { get; private set;}
+        private float _nextFireTime;
 
         public Transform AttackStart => _barrelPos;
 
@@ -33,7 +31,7 @@ namespace Game.Weapon.Base
             MagazineCurrentAmmo += toReload;
             CurrentAmmo -= toReload;
             
-            _animator.ChangeState(WeaponState.Reloading);
+            //_animator.ChangeState(WeaponState.Reloading);
         }
         
         public abstract void StartFire();
