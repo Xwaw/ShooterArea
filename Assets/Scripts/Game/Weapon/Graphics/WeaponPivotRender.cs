@@ -15,8 +15,7 @@ namespace Game.Weapon.Graphics
         [SerializeField] private WeaponController _weaponController;
         
         private Transform _weaponPos;
-
-
+        
         private bool _canShoot;
 
         private void Start()

@@ -1,3 +1,5 @@
+using Game.Core;
+using Game.Systems.AttacksPooling;
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
@@ -21,7 +23,7 @@ namespace Game.Weapon.Attacks
                 {
                     if (!hitObject.CompareTag("Enemy")) continue;
 
-                    hitObject.gameObject.TryGetComponent(out IDamageAble victim);
+                    hitObject.gameObject.TryGetComponent(out IHealth victim);
 
                     if (victim == null) continue;
 
@@ -29,7 +31,7 @@ namespace Game.Weapon.Attacks
                 }
             }
             
-            Destroy(gameObject);
+            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Swing ,gameObject);
 
             return true;
         }

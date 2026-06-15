@@ -14,19 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponInfo
   Damage: 12
   MaxMultiplier: 1.7
-  FireRate: 5.8
+  FireRate: 5.5
   BulletsPerShot: 1
   RecoilPerShot: 3
   Spread: 0.2
   Range: 30
   MaxAmmo: 999
   MagazineCapacity: 15
-  ReloadTime: 3
+  ReloadTime: 0.8
   IsReloadingMagazine: 1
   CanBeTwoHanded: 1
+  IsCameraAim: 1
   Name: Usp
   Icon: {fileID: 0}
   Category: 0
   MagazineIcon: {fileID: 0}
+  ObjectType: 2
   BulletPrefab: {fileID: 7413045587623165408, guid: 699d25c9c11fda7dabd5d14fadafa2d5, type: 3}
   WeaponPrefab: {fileID: 5273157653878929601, guid: d12cfb04e1e3bbeb7b8f76e74fd35a18, type: 3}

@@ -1,0 +1,327 @@
+fileFormatVersion: 2
+guid: 6768f0025e2c1c338bf1ff6c1f261069
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5579824044435441507
+    second: Fists_Run_0
+  - first:
+      213: -1773423160236823745
+    second: Fists_Run_1
+  - first:
+      213: -302616511916090783
+    second: Fists_Run_2
+  - first:
+      213: 6942048565975221170
+    second: Fists_Run_3
+  - first:
+      213: -7007427750094964772
+    second: Fists_Run_4
+  - first:
+      213: -3259986724189949137
+    second: Fists_Run_5
+  - first:
+      213: 6112993160002212467
+    second: Fists_Run_6
+  - first:
+      213: 2728423933913688902
+    second: Fists_Run_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fists_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 425
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.49679586, y: 0.9220079}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36702cdb7648f6d40800000000000000
+      internalID: 5579824044435441507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 425
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.49830833, y: 0.9266024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b22a128098367e0800000000000000
+      internalID: -1773423160236823745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 425
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.48934078, y: 0.93512523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ad210c2e3eccbf0800000000000000
+      internalID: -302616511916090783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 338
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.50163007, y: 0.9305627}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b38674e36c175060800000000000000
+      internalID: 6942048565975221170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_4
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 338
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.4953928, y: 0.90793514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7ff56969d90ce90800000000000000
+      internalID: -7007427750094964772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_5
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 338
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.48225984, y: 0.8839059}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f233b24b85332c2d0800000000000000
+      internalID: -3259986724189949137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.49043462, y: 0.89704174}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372135814e6b5d450800000000000000
+      internalID: 6112993160002212467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Run_7
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 251
+        width: 142
+        height: 87
+      alignment: 9
+      pivot: {x: 0.49081796, y: 0.8993439}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b6991bc1f4dd520800000000000000
+      internalID: 2728423933913688902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4ed800573bd3e5389c009c615063c6b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":142.0,"y":87.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Fists_Run_0: 5579824044435441507
+      Fists_Run_1: -1773423160236823745
+      Fists_Run_2: -302616511916090783
+      Fists_Run_3: 6942048565975221170
+      Fists_Run_4: -7007427750094964772
+      Fists_Run_5: -3259986724189949137
+      Fists_Run_6: 6112993160002212467
+      Fists_Run_7: 2728423933913688902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,7 +1,12 @@
+using System;
 using Enums;
+using Game.Core;
+using Game.Systems.AttacksPooling;
 using Game.Weapon.Base;
 using Interfaces.Weapon;
+using Unity.Cinemachine;
 using UnityEngine;
+using UnityEngine.XR;
 using Variables.Enums.Weapons;
 using Variables.StringEnums.Attack;
 using Random = UnityEngine.Random;
@@ -10,18 +15,36 @@ namespace Game.Weapon.WeaponUses
 {
     public class SemiWeaponLogic : WeaponLogicBase
     {
+        [SerializeField] CinemachineImpulseSource _impulseSource;
+
+        private void Start()
+        {
+            WeaponShot += HandleImpulse;
+        }
+        private void OnDestroy()
+        {
+            WeaponShot -= HandleImpulse;
+        }
+
+        private void HandleImpulse()
+        {
+            _impulseSource.GenerateImpulse();
+        }
+
         public override void StartFire()
         {
             if(!CanFire()) return;
             
             ConsumeAmmoAndSetCooldown();
             
-            var startPos = _barrelPos.position;
+            var startPos = _attackPos.position;
             var currentRecoil = Random.Range(-(_info.Spread / 2), _info.Spread / 2);
             var spread = Vector3.up * currentRecoil;
             
             var direction = (transform.right + spread).normalized;
-            var lineBullet = Instantiate(_info.BulletPrefab, startPos, Quaternion.identity);
+            var lineBullet = GameBootstrap.AttacksFactory.GetAttack(_info.ObjectType);
+            lineBullet.transform.position = startPos;
+            lineBullet.transform.rotation = Quaternion.identity;
 
             lineBullet.TryGetComponent(out IAttack attack);
 
@@ -29,7 +52,7 @@ namespace Game.Weapon.WeaponUses
             {
                 StartPosition = startPos,
                 Direction = direction,
-                Damage = _info.Damage,
+                Damage = _info.Damage + _stats.Damage,
                 Range = _info.Range
             };
 

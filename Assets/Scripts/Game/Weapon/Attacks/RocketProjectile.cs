@@ -1,4 +1,7 @@
 using System;
+using System.Collections;
+using Game.Core;
+using Game.Systems.AttacksPooling;
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
@@ -9,7 +12,7 @@ namespace Game.Weapon.Attacks
     public class DirectionProjectile : MonoBehaviour, IAttack
     {
         [SerializeField] private GameObject _explosiveEffect;
-        [SerializeField] private float _projectileSpeed = 20f;
+        [SerializeField] private float _projectileSpeed;
         
         private Rigidbody2D _rigidbody;
         
@@ -27,20 +30,35 @@ namespace Game.Weapon.Attacks
             var angle = Mathf.Atan2(context.Direction.y, context.Direction.x) * Mathf.Rad2Deg;
             transform.rotation = Quaternion.Euler(0,0,angle);
             
-            Destroy(gameObject, context.Range / _projectileSpeed);
+            StartCoroutine(RocketLife(context.Range / _projectileSpeed));
 
             return true;
         }
 
         private void OnTriggerEnter2D(Collider2D hit)
         {
-            Destroy(gameObject);
+            _rigidbody.linearVelocity = Vector2.zero;
+            _explosiveEffect.SetActive(true);
+            StartCoroutine(ExplosiveEffect(3));
         }
 
-        private void OnDestroy()
+        private IEnumerator RocketLife(float time)
         {
-            _instance = Instantiate(_explosiveEffect, transform.position, Quaternion.identity);
-            Destroy(_instance, 1f);
+            yield return new WaitForSeconds(time);
+            
+            _explosiveEffect.SetActive(false);
+            
+            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Rocket, gameObject);
+        }
+
+        private IEnumerator ExplosiveEffect(float time)
+        {
+            _explosiveEffect.SetActive(true);
+            yield return new WaitForSeconds(time);
+            
+            _explosiveEffect.SetActive(false);
+            
+            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Rocket, gameObject);
         }
     }
 }

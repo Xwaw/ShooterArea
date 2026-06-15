@@ -7,7 +7,7 @@ namespace Game.Entities.Logic.Graphics
     {
         [SerializeField] private MovementLogic _movementLogic;
 
-        private int _facingDirection = 1; 
+        public int FacingDirection = 1; 
 
         private void Update()
         {
@@ -19,12 +19,12 @@ namespace Game.Entities.Logic.Graphics
             float direction = _movementLogic.MovingDirection;
 
             if (direction > 0)
-                _facingDirection = 1;
+                FacingDirection = 1;
             else if (direction < 0)
-                _facingDirection = -1;
+                FacingDirection = -1;
 
             Vector3 scale = transform.localScale;
-            scale.x = Mathf.Abs(scale.x) * _facingDirection;
+            scale.x = Mathf.Abs(scale.x) * FacingDirection;
             transform.localScale = scale;
         }
     }

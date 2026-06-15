@@ -23,6 +23,8 @@ namespace Game.Entities.Enemy
         public EnemyAnimatorController AnimatorController;
         public EnemyStateMachine StateMachine;
         public Transform Target;
+        
+        public StatsController Stats;
 
         private readonly float _tickSpeed = 0.2f;
         private float _timeNextDecision;
@@ -31,6 +33,7 @@ namespace Game.Entities.Enemy
 
         private void Awake()
         {
+            Stats = GetComponentInParent<StatsController>();
             StateMachine = new EnemyStateMachine(this);
             
             StateMachine.ChangeBehaviour(EnemyBehaviour.Idle);

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e1c804af9b8439e81d1355ff5de64cc, type: 3}
   m_Name: UspItem
   m_EditorClassIdentifier: Assembly-CSharp::Game.Systems.Inventory.ItemData
-  ID: 0
+  ID: 2
   Name: Usp
   Description: Short Weapon
   Icon: {fileID: 6810470463314348764, guid: cdbb98e739569918fb30ae4b7bde9c22, type: 3}

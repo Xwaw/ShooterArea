@@ -1,4 +1,5 @@
 using System;
+using Game.Systems.AttacksPooling;
 using UnityEngine;
 
 namespace Game.Core
@@ -6,8 +7,11 @@ namespace Game.Core
     public class GameBootstrap : MonoBehaviour
     {
         [SerializeField] private ItemRegistry _itemRegistry;
+        [SerializeField] private AttacksFactory _attacksFactory;
         public static GameBootstrap Instance { get; private set; }
         public static ItemRegistry Registry => Instance._itemRegistry;
+
+        public static AttacksFactory AttacksFactory => Instance._attacksFactory;
         public void Awake()
         {
             if (Instance != null)

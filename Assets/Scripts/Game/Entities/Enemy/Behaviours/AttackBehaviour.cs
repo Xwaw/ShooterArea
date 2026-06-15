@@ -20,10 +20,10 @@ namespace Game.Entities.Enemy.Behaviours
             {
                 if(!hitObject.CompareTag("Player")) continue;
                 
-                hitObject.TryGetComponent(out IDamageAble victim);
+                hitObject.TryGetComponent(out IHealth victim);
                 if (victim != null)
                 {
-                    victim.TakeDamage(20f);
+                    victim.TakeDamage(20f + _controller.Stats.Damage);
                 }
             }
         }

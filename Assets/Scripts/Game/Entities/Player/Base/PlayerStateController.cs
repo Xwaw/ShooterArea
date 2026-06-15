@@ -1,9 +1,12 @@
 using System;
+using Game.Entities.Logic;
 using Game.Entities.Player.Movement;
+using Game.Systems.WeaponSpawner;
+using Game.Weapon.Base;
 using UnityEngine;
 using Variables.Enums.Animations;
 
-namespace Game.Entities.Player.Main
+namespace Game.Entities.Player.Base
 {
     public class PlayerStateController : MonoBehaviour
     {
@@ -13,10 +16,9 @@ namespace Game.Entities.Player.Main
         
         public event Action<CharacterState> OnStateChanged;
 
-
         private void Start()
         {
-            EvaluateState();
+            RefreshState();
         }
         private void Update()
         {
@@ -28,20 +30,31 @@ namespace Game.Entities.Player.Main
             var newState = DetermineState();
             SetState(newState);
         }
+        
+        public void RefreshState()
+        {
+            SetState(DetermineState());
+        }
 
         private CharacterState DetermineState()
         {
             if (_movementLogic == null)
                 return CharacterState.Idle;
-            
+
             if (_movementLogic.IsJumping)
                 return CharacterState.Jump;
 
-            if(_movementLogic.IsFalling)
+            if (_movementLogic.IsFalling)
                 return CharacterState.Falling;
 
             if (_movementLogic.IsMoving)
                 return CharacterState.Run;
+            
+            if(_movementLogic.IsCrouching)
+                return CharacterState.Crouch;
+
+            if (_movementLogic.IsDodging)
+                return CharacterState.Dodge;
 
             return CharacterState.Idle;
         }

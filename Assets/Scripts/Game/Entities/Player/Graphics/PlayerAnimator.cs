@@ -1,4 +1,6 @@
-using Game.Entities.Player.Main;
+using Game.Entities.Player.Base;
+using Game.Systems.WeaponSpawner;
+using Game.Weapon.Base;
 using UnityEngine;
 using Variables.Enums.Animations;
 
@@ -41,6 +43,12 @@ namespace Game.Entities.Player.Graphics
                     break;
                 case CharacterState.Falling:
                     _animator.CrossFade("Falling", _crossFadeValue);
+                    break;
+                case CharacterState.Crouch:
+                    _animator.CrossFade("Crouch", _crossFadeValue);
+                    break;
+                case CharacterState.Dodge:
+                    _animator.CrossFade("Dodge", _crossFadeValue);
                     break;
             }
         }

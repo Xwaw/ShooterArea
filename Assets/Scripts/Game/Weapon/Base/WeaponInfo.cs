@@ -1,4 +1,5 @@
 using Enums;
+using Game.Systems.AttacksPooling;
 using UnityEngine;
 
 namespace Game.Weapon.Base
@@ -29,11 +30,13 @@ namespace Game.Weapon.Base
  
         [Header("Other")]
         public bool CanBeTwoHanded;
+        public bool IsCameraAim;
         public string Name;
         public Sprite Icon;
         public WeaponCategory Category;
         public Sprite MagazineIcon;
-    
+
+        public AttacksFactory.ObjectType ObjectType;
         public GameObject BulletPrefab;
         public GameObject WeaponPrefab;
     }

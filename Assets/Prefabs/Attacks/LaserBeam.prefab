@@ -154,4 +154,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92ad530286a400fd59059bcb616a36f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LineLaser
-  _lifeTime: 1
+  _lifeTime: 0.2

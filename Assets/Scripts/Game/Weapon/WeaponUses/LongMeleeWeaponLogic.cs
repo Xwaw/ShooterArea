@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using Game.Core;
+using Game.Systems.AttacksPooling;
 using Game.Weapon.Animations;
 using Game.Weapon.Base;
 using Interfaces.Entity;
@@ -12,7 +14,7 @@ using Variables.StringEnums.Attack;
 
 namespace Game.Weapon.WeaponUses
 {
-    public class LongMeleeWeaponLogic : WeaponLogicBase
+    public class LongMeleeWeaponLogic : MeleeWeaponLogicBase
     {
         [SerializeField] private MeleeAnimatorController _animator;
         private int _combo;
@@ -21,22 +23,22 @@ namespace Game.Weapon.WeaponUses
             MeleeState.Attack1, MeleeState.Attack2, MeleeState.Attack3, MeleeState.Attack4
         };
         
-        private bool _isAttacking;
         private bool _isNextAttack;
         private bool _isFastAttacking;
 
         private void HitFrame()
         {
-            var instance = Instantiate(_info.BulletPrefab, _barrelPos.position, _barrelPos.rotation);
+            var swing = GameBootstrap.AttacksFactory.GetAttack(AttacksFactory.ObjectType.Swing);
+            swing.transform.SetPositionAndRotation(transform.position, transform.rotation);
             
-            instance.TryGetComponent(out IAttack attack);
+            swing.TryGetComponent(out IAttack attack);
 
             var context = new AttackContext
             {
-                StartPosition = instance.transform.position,
-                Damage = _info.Damage + (_combo * _info.MaxMultiplier),
+                StartPosition = swing.transform.position,
+                Damage = (_info.Damage) + (_combo * _info.MaxMultiplier),
                 Range = _info.Range,
-                HitMarker = _barrelPos,
+                HitMarker = _attackPos,
             };
             
             attack.ActiveAttack(context);
@@ -45,14 +47,14 @@ namespace Game.Weapon.WeaponUses
         }
         private void OnAttackStart()
         {
-            _isAttacking = true;
+            IsAttacking = true;
             _isNextAttack = false;
             _isFastAttacking = false;
         }
         private void OnAttackEnd()
         {
             _isNextAttack = false;
-            _isAttacking = false;
+            IsAttacking = false;
             _isFastAttacking = false;
             _combo = 0;
         }
@@ -66,7 +68,7 @@ namespace Game.Weapon.WeaponUses
 
         public override void StartFire()
         {
-            if (_isAttacking && !_isNextAttack)
+            if (IsAttacking && !_isNextAttack)
             {
                 _isFastAttacking = true;
                 return;

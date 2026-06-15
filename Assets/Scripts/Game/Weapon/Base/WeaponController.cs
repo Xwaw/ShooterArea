@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using Enums;
 using Game.Entities.Player.Input;
+using Game.Systems.Camera;
 using Game.Systems.Inventory;
 using Game.Systems.WeaponSpawner;
 using Game.Weapon.Graphics;
@@ -14,8 +15,9 @@ namespace Game.Weapon.Base
     public class WeaponController : MonoBehaviour // Logic Weapons Uses for PlayerController
     {
         [SerializeField] private WeaponSpawner _weaponSpawner;
+        [SerializeField] private CameraAim _cameraAim;
         public WeaponEntry ActiveWeapon { get; private set; }
-
+        
         public event Action<WeaponEntry> OnWeaponChanged;
         public void HandleInput(InputController input)
         {
@@ -44,6 +46,8 @@ namespace Game.Weapon.Base
 
             if (entry == null) return;
             if (ActiveWeapon == entry) return;
+            
+            _cameraAim.IsAiming = entry.WeaponLogic.Info.IsCameraAim;
 
             ActiveWeapon?.Hide();
 

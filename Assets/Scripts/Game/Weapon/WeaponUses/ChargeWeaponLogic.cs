@@ -1,4 +1,6 @@
 using System;
+using Game.Core;
+using Game.Systems.AttacksPooling;
 using Game.Weapon.Base;
 using Interfaces.Weapon;
 using UnityEditor;
@@ -37,12 +39,14 @@ namespace Game.Weapon.WeaponUses
             
             ConsumeAmmoAndSetCooldown();
             
-            var startPos = _barrelPos.position;
+            var startPos = _attackPos.position;
             var currentRecoil = Random.Range(-(_info.Spread / 2), _info.Spread / 2);
             var spread = Vector3.up * currentRecoil;
             
             var direction = (transform.right + spread).normalized;
-            var lineBullet = Instantiate(_info.BulletPrefab, startPos, Quaternion.identity);
+            var lineBullet = GameBootstrap.AttacksFactory.GetAttack(_info.ObjectType);
+            lineBullet.transform.position = startPos;
+            lineBullet.transform.rotation = Quaternion.identity;
 
             lineBullet.TryGetComponent(out IAttack attack);
             
@@ -50,7 +54,7 @@ namespace Game.Weapon.WeaponUses
             {
                 StartPosition = startPos,
                 Direction = direction,
-                Damage = _info.Damage * _chargeLevel,
+                Damage = (_info.Damage + _stats.Damage) * _chargeLevel,
                 Range = _info.Range,
             };
 

@@ -128,8 +128,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.Animations.MeleeAnimatorController
   Animator: {fileID: 7541654567291756044}
-  IsAttack: 0
-  OnNextAttack: 0
 --- !u!1 &1232328870414616684
 GameObject:
   m_ObjectHideFlags: 0
@@ -266,5 +264,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.WeaponUses.LongMeleeWeaponLogic
   _info: {fileID: 11400000, guid: f72e1ba71efec4286aca35f038746a4f, type: 2}
-  _barrelPos: {fileID: 6095943396073439263}
+  _attackPos: {fileID: 6095943396073439263}
   _animator: {fileID: 4756645518870558086}

@@ -24,9 +24,11 @@ MonoBehaviour:
   ReloadTime: 5
   IsReloadingMagazine: 0
   CanBeTwoHanded: 0
+  IsCameraAim: 1
   Name: Laser Gun
   Icon: {fileID: 0}
   Category: 8
   MagazineIcon: {fileID: 0}
+  ObjectType: 3
   BulletPrefab: {fileID: 7413045587623165408, guid: e3b1438ae893699318fbd6d12ca0c912, type: 3}
   WeaponPrefab: {fileID: 5273157653878929601, guid: 3823ac9be28daca648481b3251c04df9, type: 3}

@@ -14,7 +14,7 @@ namespace Game.Entities.Player.Input
         public bool JumpReleasedThisFrame { get; private set; }
 
         public bool CrouchHeld { get; private set; }
-        public bool DodgeHeld { get; private set; }
+        public bool DodgePressedThisFrame { get; private set; }
 
         // Mouse / combat
         public bool ShootHeld { get; private set; }
@@ -28,6 +28,8 @@ namespace Game.Entities.Player.Input
 
         public float ScrollInput { get; private set; }
         public Vector2 MousePosition { get; private set; }
+        
+        public bool UsePressedThisFrame { get; private set; }
 
         private void Awake()
         {
@@ -52,7 +54,6 @@ namespace Game.Entities.Player.Input
 
             // Dodge
             _inputActions.Player.Dodge.performed += OnDodgeStarted;
-            _inputActions.Player.Dodge.canceled += OnDodgeCancelled;
 
             // Shoot
             _inputActions.Player.Shoot.started += OnShootStarted;
@@ -72,6 +73,9 @@ namespace Game.Entities.Player.Input
             // Aim
             _inputActions.Player.Aim.performed += OnAimPerformed;
             _inputActions.Player.Aim.canceled += OnAimCanceled;
+            
+            // Use
+            _inputActions.Player.Use.started += OnUsePerformed;
         }
 
         private void OnDisable()
@@ -90,7 +94,6 @@ namespace Game.Entities.Player.Input
 
             // Dodge
             _inputActions.Player.Dodge.performed -= OnDodgeStarted;
-            _inputActions.Player.Dodge.canceled -= OnDodgeCancelled;
         
             // Shoot
             _inputActions.Player.Shoot.started -= OnShootStarted;
@@ -110,6 +113,8 @@ namespace Game.Entities.Player.Input
             // Aim
             _inputActions.Player.Aim.performed -= OnAimPerformed;
             _inputActions.Player.Aim.canceled -= OnAimCanceled;
+            
+            _inputActions.Player.Use.started -= OnUsePerformed;
 
             _inputActions.Disable();
         }
@@ -126,6 +131,10 @@ namespace Game.Entities.Player.Input
 
             SecondaryPressedThisFrame = false;
             SecondaryReleasedThisFrame = false;
+
+            UsePressedThisFrame = false;
+            
+            DodgePressedThisFrame = false;
 
             ScrollInput = 0f;
         }
@@ -164,12 +173,7 @@ namespace Game.Entities.Player.Input
 
         private void OnDodgeStarted(InputAction.CallbackContext ctx)
         {
-            DodgeHeld = true;
-        }
-    
-        private void OnDodgeCancelled(InputAction.CallbackContext ctx)
-        {
-            DodgeHeld = false;
+            DodgePressedThisFrame = true;
         }
 
         private void OnShootStarted(InputAction.CallbackContext ctx)
@@ -219,6 +223,11 @@ namespace Game.Entities.Player.Input
         private void OnAimCanceled(InputAction.CallbackContext ctx)
         {
             MousePosition = Vector2.zero;
+        }
+        
+        private void OnUsePerformed(InputAction.CallbackContext ctx)
+        {
+            UsePressedThisFrame = true;
         }
     }
 }

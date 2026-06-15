@@ -10,6 +10,7 @@ namespace Enums
         MachineGun,
         Explosive,
         Throwable,
+        Melee,
         Special
     }
 

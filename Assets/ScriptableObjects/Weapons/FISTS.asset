@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd88f407226a6d39cbe66bef4b2cb1a1, type: 3}
+  m_Name: FISTS
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.Base.WeaponInfo
+  Damage: 1
+  MaxMultiplier: 1
+  FireRate: 1
+  BulletsPerShot: 1
+  RecoilPerShot: 1
+  Spread: 1
+  Range: 2
+  MaxAmmo: 1
+  MagazineCapacity: 1
+  ReloadTime: 1
+  IsReloadingMagazine: 0
+  CanBeTwoHanded: 0
+  IsCameraAim: 0
+  Name: Fists
+  Icon: {fileID: 0}
+  Category: 8
+  MagazineIcon: {fileID: 0}
+  ObjectType: 1
+  BulletPrefab: {fileID: 0}
+  WeaponPrefab: {fileID: 1053362771917823105, guid: f5fa9c63f4562a380a7f455965549984, type: 3}

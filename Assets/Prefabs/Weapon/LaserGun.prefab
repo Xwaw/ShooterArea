@@ -127,6 +127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e74cd11b20dda18fdbe41bd8b777ed82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.Graphics.WeaponAnimatorController
+  GunLogic: {fileID: -4092101379960386572}
   Animator: {fileID: 5782046467266071620}
 --- !u!1 &1232328870414616684
 GameObject:
@@ -205,6 +206,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Weapon.WeaponUses.ChargeWeaponLogic
   _info: {fileID: 11400000, guid: f32929b86b090b6249d01652091543e8, type: 2}
-  _barrelPos: {fileID: 6095943396073439263}
-  _animator: {fileID: 7079149913357561296}
+  _attackPos: {fileID: 6095943396073439263}
   _chargeTime: 2

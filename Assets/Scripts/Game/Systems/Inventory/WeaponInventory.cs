@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Game.Core;
 using UnityEngine;
 using Variables.Enums.Inventory;
 
@@ -10,17 +11,19 @@ namespace Game.Systems.Inventory
         public List<ItemData> Slots { get; set; } = new List<ItemData>();
         private int ActiveSlot { get; set; }
         public event Action<ItemData> OnWeaponChanged;
-
         private void Start()
         {
-            if(Slots.Count > 0)
-                OnWeaponChanged?.Invoke(GetActiveItem());
+            OnWeaponChanged?.Invoke(GetActiveItem());
         }
 
         public void AddItem(ItemData weapon)
         {
-            if (weapon.Type != ItemType.Weapon)
+            if (weapon.Type == ItemType.Packet)
                 return;
+            
+            if(Slots.Count != 0)
+                if(Slots[ActiveSlot].ID == 0)
+                    RemoveItem(0);
             
             Slots.Add(weapon);
             

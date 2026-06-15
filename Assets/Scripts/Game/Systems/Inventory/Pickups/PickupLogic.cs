@@ -3,6 +3,7 @@ using Game.Core;
 using Game.Weapon.Base;
 using Interfaces.Pickups;
 using UnityEngine;
+using Variables.Enums.Inventory;
 
 namespace Game.Systems.Inventory.Pickups
 {
@@ -11,10 +12,24 @@ namespace Game.Systems.Inventory.Pickups
         [SerializeField] private PickupController _controller;
         private void OnTriggerEnter2D(Collider2D collision)
         {
-            var inventory = collision.GetComponentInParent<WeaponInventory>();
-            if (inventory == null) return;
+            switch (_controller.ItemData.Type)
+            {
+                case ItemType.Weapon:
+                {
+                    var inventory = collision.GetComponentInParent<WeaponInventory>();
+                    if (inventory == null) return;
 
-            inventory.AddItem(_controller.ItemData);
+                    inventory.AddItem(_controller.ItemData);
+                    break;
+                }
+                case ItemType.Packet:
+                {
+                    var inventory = collision.GetComponentInParent<PacketInventory>();
+                    if (inventory == null) return;
+                    inventory.ReplaceItem(_controller.ItemData);
+                    break;
+                }
+            }
 
             Destroy(gameObject);
         }

@@ -28,5 +28,6 @@ MonoBehaviour:
   Icon: {fileID: 8672556230567534614, guid: 4cbba0022b5eef14bb2151071ca0231c, type: 3}
   Category: 0
   MagazineIcon: {fileID: 0}
+  ObjectType: 1
   BulletPrefab: {fileID: 1053362771917823105, guid: f5fa9c63f4562a380a7f455965549984, type: 3}
   WeaponPrefab: {fileID: 5273157653878929601, guid: f7b90dfacb82cd88facae6ae753377d2, type: 3}

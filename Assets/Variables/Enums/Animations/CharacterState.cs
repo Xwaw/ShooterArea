@@ -8,6 +8,5 @@ namespace Variables.Enums.Animations
         Jump,
         Falling,
         Dodge,
-        Kick
     }
 }

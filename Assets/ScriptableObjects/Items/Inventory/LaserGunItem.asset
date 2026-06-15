@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e1c804af9b8439e81d1355ff5de64cc, type: 3}
   m_Name: LaserGunItem
   m_EditorClassIdentifier: Assembly-CSharp::Game.Systems.Inventory.ItemData
-  ID: 2
+  ID: 0
   Name: Laser Gun
   Description: Hold to take more damage
   Icon: {fileID: -1796033823884457378, guid: bc9514ea116d688eba7bbf107e93b47d, type: 3}

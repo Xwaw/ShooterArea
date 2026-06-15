@@ -1,4 +1,6 @@
 using System;
+using Game.Weapon.Base;
+using UnityEditor;
 using UnityEngine;
 using Variables.Enums.Weapons;
 
@@ -7,29 +9,38 @@ namespace Game.Weapon.Animations
     [RequireComponent(typeof(Animator))]
     public class GunAnimatorController : MonoBehaviour
     {
+        public WeaponLogicBase GunLogic;
         public Animator Animator;
-        public event Action OnMagazineIn;
-        private GunState GetCurrentStates { get; set; }
-        public void OnMagazineInEvent() => OnMagazineIn?.Invoke();
+        private GunState CurrentState { get; set; }
 
         public void ChangeState(GunState newStates)
         {
-            if (GetCurrentStates == newStates) return;
+            if (CurrentState == newStates) return;
         
-            GetCurrentStates = newStates;
+            CurrentState = newStates;
 
-            switch (newStates)
+            Animator.CrossFade(newStates.ToString(), 0);
+        }
+
+        private void Update()
+        {
+            if(GunLogic.IsReloading)
+                ChangeState(GunState.Reload);
+            else if(GunLogic.MagazineCurrentAmmo == 0)
+                ChangeState(GunState.Empty);
+            else
             {
-                case GunState.Idle:
-                    Animator.Play("Idle");
-                    break;
-                case GunState.Empty:
-                    Animator.Play("Empty");
-                    break;
-                case GunState.Reloading:
-                    Animator.Play("Reload");
-                    break;
+                ChangeState(GunState.Idle);
             }
+        }
+
+        private void OnDrawGizmos()
+        {
+            Handles.color = Color.green;
+            Handles.Label(transform.position - Vector3.one * 2, "IsReloading: " + GunLogic.IsReloading);
+            
+            Handles.color = Color.yellow;
+            Handles.Label(transform.position - Vector3.one * 2.5f, "State: " + CurrentState);
         }
     }
 }

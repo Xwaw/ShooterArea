@@ -10,7 +10,6 @@ namespace Game.Weapon.Animations
     public class MeleeAnimatorController : MonoBehaviour
     {
         public Animator Animator;
-
         public event Action OnFrameStart;
         public event Action OnFrameEnd;
         public event Action OnHitFrame;
@@ -23,7 +22,7 @@ namespace Game.Weapon.Animations
             { MeleeState.Attack1 , "Attack1"},
             { MeleeState.Attack2 , "Attack2"},
             { MeleeState.Attack3 , "Attack3"},
-            { MeleeState.Attack4 , "Attack4"},
+            { MeleeState.Attack4 , "Attack4"}
         };
         
         public void ChangeState(MeleeState newStates)

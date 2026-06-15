@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace Game.Entities.Base
 {
-    public class HealthController : MonoBehaviour, IDamageAble
+    public class HealthController : MonoBehaviour, IHealth
     {
         [SerializeField] private HurtController _hurtController;
         [SerializeField] private int _maxHealth = 100;
@@ -14,19 +14,25 @@ namespace Game.Entities.Base
         
         public event Action OnDeath;
         public event Action OnHit;
+        
+        private StatsController _stats;
 
         private bool IsDead { get; set; }
 
         private void Awake()
         {
             Health = _maxHealth;
+            _stats = GetComponentInParent<StatsController>();
         }
 
         public void TakeDamage(float damage)
         {
             if(IsDead) return;
+            if(_stats == null) return;
             
-            if (0 >= Health - damage)
+            var damageAmount = damage - _stats.Defence < 0 ? 0 : damage - _stats.Defence;
+            
+            if (0 >= Health - damageAmount)
             {
                 Health = 0;
 
@@ -37,11 +43,18 @@ namespace Game.Entities.Base
                 
                 return;
             }
-            Health -= damage;
+            Health -= damageAmount;
             
             OnHit?.Invoke();
+        }
+
+        public void Heal(float heal)
+        {
+            if(IsDead) return;
             
-            Debug.Log(Health);
+            Health += heal;
+            if (Health > _maxHealth)
+                Health = _maxHealth;
         }
 
         private void OnDrawGizmos()

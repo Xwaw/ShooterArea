@@ -2,7 +2,7 @@ namespace Variables.Enums.Weapons
 {
     public enum GunState
     {
-        Idle, Empty, Reloading
+        Idle, Empty, Reload
     }
 
     public enum MeleeState

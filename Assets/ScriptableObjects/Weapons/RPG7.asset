@@ -14,19 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponInfo
   Damage: 10
   MaxMultiplier: 1.1
-  FireRate: 1
+  FireRate: 10
   BulletsPerShot: 1
   RecoilPerShot: 0
   Spread: 0
   Range: 40
   MaxAmmo: 40
   MagazineCapacity: 1
-  ReloadTime: 3
+  ReloadTime: 0.8
   IsReloadingMagazine: 1
   CanBeTwoHanded: 0
+  IsCameraAim: 1
   Name: RPG-7
   Icon: {fileID: 0}
   Category: 6
   MagazineIcon: {fileID: 0}
-  BulletPrefab: {fileID: 7413045587623165408, guid: 4fbbfa9646530cca79c48d021249670f, type: 3}
+  ObjectType: 0
+  BulletPrefab: {fileID: 6522473539250265103, guid: 6c803f0abb6c3effdbf277fe8eb62b4f, type: 3}
   WeaponPrefab: {fileID: 5273157653878929601, guid: 4d79a0bcdd96cd3bf965a94346ea1f55, type: 3}

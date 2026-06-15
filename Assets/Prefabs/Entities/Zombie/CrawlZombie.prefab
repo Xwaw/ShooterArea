@@ -47,6 +47,7 @@ GameObject:
   - component: {fileID: 3831424822060788240}
   - component: {fileID: -2114654115469359663}
   - component: {fileID: 3040593640916644904}
+  - component: {fileID: 1233315623159938682}
   m_Layer: 6
   m_Name: CrawlZombie
   m_TagString: Enemy
@@ -110,6 +111,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e470a330145683e5d8f7da2bee1c7f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.HealthController
+  _hurtController: {fileID: 0}
   _maxHealth: 70
 --- !u!114 &7615864688813380499
 MonoBehaviour:
@@ -128,6 +130,7 @@ MonoBehaviour:
   ChaseLogic: {fileID: -2114654115469359663}
   AnimatorController: {fileID: 1360961149791444507}
   Target: {fileID: 0}
+  Stats: {fileID: 1233315623159938682}
 --- !u!114 &8972131563131145416
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -219,6 +222,21 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.5968933, y: 0.33102512}
   m_EdgeRadius: 0
+--- !u!114 &1233315623159938682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521053fec0624dc71bed88596e60f829, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.StatsController
+  Damage: 0
+  Defence: 0
+  AttackSpeed: 0
 --- !u!1 &5407804593697940991
 GameObject:
   m_ObjectHideFlags: 0

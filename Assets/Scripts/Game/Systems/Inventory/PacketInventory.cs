@@ -1,3 +1,8 @@
+using System;
+using Game.Core;
+using Interfaces.Entity;
+using Interfaces.Pocket;
+using UnityEditor;
 using UnityEngine;
 using Variables.Enums.Inventory;
 
@@ -5,28 +10,38 @@ namespace Game.Systems.Inventory
 {
     public class PacketInventory : MonoBehaviour
     {
-        //private ItemData _packetItem;
+        private ItemData _packetItem;
 
-        private void ReplaceItem(ItemData item)
+        public void ReplaceItem(ItemData item)
         {
             if(item.Type != ItemType.Packet)
                 return;
             
-            //_packetItem = item.GameObject;
+            _packetItem = item;
         }
 
-        private void DropItem()
+        private void RemoveItem()
         {
-            //if(_packetItem == null) return;
-            
-            //_packetItem == null;
+            _packetItem = null;
         }
 
-        private void UseItem()
+        public void UseItem()
         {
-            //if(_packetItem == null) return;
+            if(_packetItem == null) return;
+
+            var item = GameBootstrap.Registry.ItemPrefabs[_packetItem.ID];
             
-            //_packetItem.Use();
+            Debug.Log(item.Item.Name);
+            
+            if (item == null) return;
+            
+            item.Prefab.TryGetComponent(out IPocket pocket);
+            if(pocket == null) return;
+            
+            var isUsed = pocket.Use(gameObject);
+            
+            if(isUsed)
+                RemoveItem();
         }
     }
 }

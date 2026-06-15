@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: df165ca144b4cfb2192bb25a13baff0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5066773201751413827
+    second: Fists_Dodge_0
+  - first:
+      213: -8844530832330803124
+    second: Fists_Dodge_1
+  - first:
+      213: -6145310578065035409
+    second: Fists_Dodge_2
+  - first:
+      213: 4228481107150081249
+    second: Fists_Dodge_3
+  - first:
+      213: 3245894830289173112
+    second: Fists_Dodge_4
+  - first:
+      213: -4951704530382504175
+    second: Fists_Dodge_5
+  - first:
+      213: -5503048899090386326
+    second: Fists_Dodge_6
+  - first:
+      213: 8030499543268097361
+    second: Fists_Dodge_7
+  - first:
+      213: 8688421641781587742
+    second: Fists_Dodge_8
+  - first:
+      213: 6793747693980670756
+    second: Fists_Dodge_9
+  - first:
+      213: -8041358909355335834
+    second: Fists_Dodge_10
+  - first:
+      213: -1100874496125296304
+    second: Fists_Dodge_11
+  - first:
+      213: 2733060784664373024
+    second: Fists_Dodge_12
+  - first:
+      213: -6907824645700652989
+    second: Fists_Dodge_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fists_Dodge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 891
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.44133013, y: 0.71724296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3449cdfc16bc05640800000000000000
+      internalID: 5066773201751413827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 891
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43988872, y: 0.720001}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48beed711ae14580800000000000000
+      internalID: -8844530832330803124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 891
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43969706, y: 0.70216817}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fabf7a69877baa0800000000000000
+      internalID: -6145310578065035409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 758
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43939883, y: 0.70668614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec812bd9259eaa30800000000000000
+      internalID: 4228481107150081249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 758
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43408555, y: 0.7103703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ab9a1962cbb0d20800000000000000
+      internalID: 3245894830289173112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_5
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 758
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.4223286, y: 0.7155179}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fbbd107f2084bb0800000000000000
+      internalID: -4951704530382504175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 625
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.4288254, y: 0.71638846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62fc14ce2e31a3b0800000000000000
+      internalID: -5503048899090386326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_7
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 625
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43663213, y: 0.72248185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d7e6589c0127f60800000000000000
+      internalID: 8030499543268097361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_8
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 625
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.44946375, y: 0.71980643}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f25313379739870800000000000000
+      internalID: 8688421641781587742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 492
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.45345196, y: 0.723837}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bd859688d384e50800000000000000
+      internalID: 6793747693980670756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 492
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.45231354, y: 0.7181993}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fd3784daa576090800000000000000
+      internalID: -8041358909355335834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 492
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.4463007, y: 0.7201171}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0512a2c7a78e8b0f0800000000000000
+      internalID: -1100874496125296304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 359
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.44888645, y: 0.7116461}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0276873ad48cde520800000000000000
+      internalID: 2733060784664373024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fists_Dodge_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 359
+        width: 139
+        height: 133
+      alignment: 9
+      pivot: {x: 0.4492496, y: 0.69886655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340f25e751a7220a0800000000000000
+      internalID: -6907824645700652989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a7262b7f9ff2a835fbdfa3fd2bdadd04
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":139.0,"y":133.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Fists_Dodge_0: 5066773201751413827
+      Fists_Dodge_1: -8844530832330803124
+      Fists_Dodge_10: -8041358909355335834
+      Fists_Dodge_11: -1100874496125296304
+      Fists_Dodge_12: 2733060784664373024
+      Fists_Dodge_13: -6907824645700652989
+      Fists_Dodge_2: -6145310578065035409
+      Fists_Dodge_3: 4228481107150081249
+      Fists_Dodge_4: 3245894830289173112
+      Fists_Dodge_5: -4951704530382504175
+      Fists_Dodge_6: -5503048899090386326
+      Fists_Dodge_7: 8030499543268097361
+      Fists_Dodge_8: 8688421641781587742
+      Fists_Dodge_9: 6793747693980670756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
