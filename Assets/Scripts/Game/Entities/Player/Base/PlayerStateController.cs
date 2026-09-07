@@ -1,4 +1,5 @@
 using System;
+using Game.Entities.Base;
 using Game.Entities.Logic;
 using Game.Entities.Player.Movement;
 using Game.Systems.WeaponSpawner;
@@ -11,6 +12,7 @@ namespace Game.Entities.Player.Base
     public class PlayerStateController : MonoBehaviour
     {
         [SerializeField] private MovementLogic _movementLogic;
+        [SerializeField] private HealthController _healthController;
         
         public CharacterState CurrentState {get; private set;}
         
@@ -38,6 +40,9 @@ namespace Game.Entities.Player.Base
 
         private CharacterState DetermineState()
         {
+            if (_healthController.IsDead)
+                return CharacterState.Death;
+            
             if (_movementLogic == null)
                 return CharacterState.Idle;
 

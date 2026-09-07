@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using Game.Core;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Game.Weapon.Animations;
 using Game.Weapon.Base;
 using Interfaces.Entity;
@@ -28,7 +29,7 @@ namespace Game.Weapon.WeaponUses
 
         private void HitFrame()
         {
-            var swing = GameBootstrap.AttacksFactory.GetAttack(AttacksFactory.ObjectType.Swing);
+            var swing = ObjectPoolManager.Instance.GetOrInstantiate(_info.BulletPrefab);
             swing.transform.SetPositionAndRotation(transform.position, transform.rotation);
             
             swing.TryGetComponent(out IAttack attack);

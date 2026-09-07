@@ -45,7 +45,11 @@ GameObject:
   - component: {fileID: 7615864688813380499}
   - component: {fileID: 8972131563131145416}
   - component: {fileID: 970684126636997857}
+  - component: {fileID: 7319471731054785330}
+  - component: {fileID: 7463796965682978232}
+  - component: {fileID: 1449456219955160886}
   - component: {fileID: 3040593640916644904}
+  - component: {fileID: 6906504339199286484}
   m_Layer: 6
   m_Name: Zombie
   m_TagString: Enemy
@@ -62,7 +66,7 @@ Transform:
   m_GameObject: {fileID: 3104897486865248168}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -73.6, y: 2.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -86,7 +90,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0
-  m_GravityScale: 1
+  m_GravityScale: 9
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -126,10 +130,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
   HealthController: {fileID: 8050467041269679406}
   DeathLogic: {fileID: 970684126636997857}
-  ChaseLogic: {fileID: 0}
+  ChaseLogic: {fileID: 7463796965682978232}
+  AttackLogic: {fileID: 1449456219955160886}
   AnimatorController: {fileID: 1360961149791444507}
   Target: {fileID: 0}
-  Stats: {fileID: 0}
+  EffectController: {fileID: 6906504339199286484}
+  Stats: {fileID: 7319471731054785330}
 --- !u!114 &8972131563131145416
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,8 +150,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Movement.MovementLogic
   _rigidbody: {fileID: 1644245117811657754}
   _groundDetection: {fileID: 4211259059048601569}
-  _speed: 2.5
+  _statsController: {fileID: 7319471731054785330}
+  _acceleration: 0
+  _maxSpeed: 5.5
   _jumpForce: 25
+  _dodgeCooldown: 0
+  _dodgeDuration: 0
+  _dodgeForce: 0
 --- !u!114 &970684126636997857
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158,8 +169,59 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf9a4a8529ba33387ac64ecf03388d2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Logic.Deaths.EffectDeathLogic
+  PrefabPickup: {fileID: 0}
+  Drops: []
   _timeToEffect: 2
   _deathEffect: {fileID: 3104897486865248168, guid: 5e09b5bba146205798dc47ae983d72b3, type: 3}
+--- !u!114 &7319471731054785330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521053fec0624dc71bed88596e60f829, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.StatsController
+  Damage: 0
+  Defence: 0
+  AttackSpeed: 0
+  SpeedMultiplier: 1
+  AttackSpeedMultiplier: 1
+  IsInvisible: 0
+--- !u!114 &7463796965682978232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd6c13384c9c4a0c93cc59b29b1031de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Logic.Chases.RageChaseLogic
+  ViewDistance: 25
+  AttackDistance: 2
+  MovementLogic: {fileID: 8972131563131145416}
+  _controller: {fileID: 7615864688813380499}
+--- !u!114 &1449456219955160886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa59a99b4877415b93795f9576e590e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Logic.Attacks.MeleeAttackLogic
+  Damage: 23
+  AttackSpeed: 1
+  _controller: {fileID: 7615864688813380499}
 --- !u!61 &3040593640916644904
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -206,6 +268,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.60053444, y: 2.2972083}
   m_EdgeRadius: 0
+--- !u!114 &6906504339199286484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b04767ca131b281efb4d99aa2bdbbe57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.EffectStatus.EffectController
+  _effectTick: 0.2
 --- !u!1 &5407804593697940991
 GameObject:
   m_ObjectHideFlags: 0
@@ -269,6 +344,7 @@ GameObject:
   - component: {fileID: 7390879263802104670}
   - component: {fileID: 4679542901366492584}
   - component: {fileID: 1360961149791444507}
+  - component: {fileID: 7287835146381572550}
   m_Layer: 6
   m_Name: Graphics
   m_TagString: Enemy
@@ -385,6 +461,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Graphics.RenderLogic
   _movementLogic: {fileID: 8972131563131145416}
+  FacingDirection: 1
 --- !u!114 &1360961149791444507
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -399,6 +476,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimatorController
   Animator: {fileID: 7390879263802104670}
   IsAttacking: 0
+--- !u!114 &7287835146381572550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6719331309783795013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45a05e0c6382d7aff9b8f0937d2f13aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.EffectStatus.EffectsRender.InvisibilityRender
+  _statsController: {fileID: 7319471731054785330}
+  _renderers:
+  - {fileID: 4329840624103570737}
 --- !u!1 &6837078026990819734
 GameObject:
   m_ObjectHideFlags: 0

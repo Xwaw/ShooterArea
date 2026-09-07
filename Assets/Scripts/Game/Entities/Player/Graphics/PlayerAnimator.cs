@@ -50,6 +50,9 @@ namespace Game.Entities.Player.Graphics
                 case CharacterState.Dodge:
                     _animator.CrossFade("Dodge", _crossFadeValue);
                     break;
+                case CharacterState.Death:
+                    _animator.CrossFade("Death", _crossFadeValue);
+                    break;
             }
         }
     }

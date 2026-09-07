@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 72a3b9659a35f9a4b9bb1928f2e2f089
+guid: a14e0d33d99f696cb83b03f6b4d54038
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5649975924996932652
-    second: TESTJUMP_0
+      213: 2024676770444703881
+    second: Wall_Collision_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TESTJUMP_0
+      name: Wall_Collision_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 208
-        height: 368
+        width: 112
+        height: 440
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c2483fe3b2fb86e40800000000000000
-      internalID: 5649975924996932652
+      spriteID: 9887757abc8191c10800000000000000
+      internalID: 2024676770444703881
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      TESTJUMP_0: 5649975924996932652
+      Wall_Collision_0: 2024676770444703881
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

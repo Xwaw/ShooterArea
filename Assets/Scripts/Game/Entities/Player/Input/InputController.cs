@@ -30,6 +30,9 @@ namespace Game.Entities.Player.Input
         public Vector2 MousePosition { get; private set; }
         
         public bool UsePressedThisFrame { get; private set; }
+        
+        public bool DropPressedThisFrame { get; private set; }
+        public bool DropHeld { get; private set; }
 
         private void Awake()
         {
@@ -76,6 +79,11 @@ namespace Game.Entities.Player.Input
             
             // Use
             _inputActions.Player.Use.started += OnUsePerformed;
+
+            _inputActions.Player.Drop.started += OnDropPressedThisFrame;
+            
+            _inputActions.Player.Drop.performed += OnDropPerformed;
+            _inputActions.Player.Drop.canceled += OnDropCancelled;
         }
 
         private void OnDisable()
@@ -115,6 +123,11 @@ namespace Game.Entities.Player.Input
             _inputActions.Player.Aim.canceled -= OnAimCanceled;
             
             _inputActions.Player.Use.started -= OnUsePerformed;
+            
+            _inputActions.Player.Drop.started -= OnDropPressedThisFrame;
+            
+            _inputActions.Player.Drop.performed -= OnDropPerformed;
+            _inputActions.Player.Drop.canceled -= OnDropCancelled;
 
             _inputActions.Disable();
         }
@@ -135,6 +148,8 @@ namespace Game.Entities.Player.Input
             UsePressedThisFrame = false;
             
             DodgePressedThisFrame = false;
+            
+            DropPressedThisFrame = false;
 
             ScrollInput = 0f;
         }
@@ -228,6 +243,20 @@ namespace Game.Entities.Player.Input
         private void OnUsePerformed(InputAction.CallbackContext ctx)
         {
             UsePressedThisFrame = true;
+        }
+
+        private void OnDropPerformed(InputAction.CallbackContext ctx)
+        {
+            DropHeld = true;
+        }
+        private void OnDropCancelled(InputAction.CallbackContext ctx)
+        {
+            DropHeld = false;
+        }
+
+        private void OnDropPressedThisFrame(InputAction.CallbackContext ctx)
+        {
+            DropPressedThisFrame = true;
         }
     }
 }

@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using Game.Entities.Enemy;
 using Game.Entities.Logic.Components;
+using Game.Systems.ObjectPooling;
 using UnityEngine;
 
 namespace Game.Entities.Logic.Deaths
@@ -10,21 +11,13 @@ namespace Game.Entities.Logic.Deaths
     {
         [SerializeField] private float _timeToEffect;
         [SerializeField] private GameObject _deathEffect;
-        private GameObject _deathEffectInstance;
-
-        private void Awake()
-        {
-            _deathEffectInstance = Instantiate(_deathEffect);
-            
-            _deathEffectInstance.SetActive(false);
-        }
-
+        
         public override void HandleDeath()
         {
-            _deathEffectInstance.transform.position = transform.position;
-            _deathEffectInstance.SetActive(true);
+            var effect = ObjectPoolManager.Instance.GetOrInstantiate(_deathEffect);
+            effect.transform.position = transform.position;
             
-            Destroy(gameObject);
+            base.HandleDeath();
         }
     }
 }

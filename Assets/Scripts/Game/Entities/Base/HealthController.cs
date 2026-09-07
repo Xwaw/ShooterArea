@@ -8,7 +8,6 @@ namespace Game.Entities.Base
 {
     public class HealthController : MonoBehaviour, IHealth
     {
-        [SerializeField] private HurtController _hurtController;
         [SerializeField] private int _maxHealth = 100;
         public float Health { get; private set; }
         
@@ -17,7 +16,17 @@ namespace Game.Entities.Base
         
         private StatsController _stats;
 
-        private bool IsDead { get; set; }
+        private bool _isDead;
+
+        public bool IsDead
+        {
+            get => _isDead;
+            private set
+            {
+                Debug.Log($"IsDead -> {value}\n{Environment.StackTrace}");
+                _isDead = value;
+            }
+        }
 
         private void Awake()
         {
@@ -35,17 +44,22 @@ namespace Game.Entities.Base
             if (0 >= Health - damageAmount)
             {
                 Health = 0;
-
                 IsDead = true;
+                
                 OnDeath?.Invoke();
                 
                 OnHit?.Invoke();
-                
                 return;
             }
             Health -= damageAmount;
             
             OnHit?.Invoke();
+        }
+
+        public void Reset()
+        {
+            Health = _maxHealth;
+            IsDead = false;
         }
 
         public void Heal(float heal)

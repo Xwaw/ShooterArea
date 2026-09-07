@@ -18,7 +18,7 @@ namespace UI
         private Label _healthLabel;
         private VisualElement _healthBar;
         
-        // Weapon Container
+        // Weapon Container //
         private Label _weaponName;
         private Label _ammoValue;
         

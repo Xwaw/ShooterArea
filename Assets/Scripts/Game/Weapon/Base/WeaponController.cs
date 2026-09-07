@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Enums;
+using Game.Entities.Base;
 using Game.Entities.Player.Input;
 using Game.Systems.Camera;
 using Game.Systems.Inventory;
@@ -8,6 +9,7 @@ using Game.Systems.WeaponSpawner;
 using Game.Weapon.Graphics;
 using Interfaces.Weapon;
 using Unity.VisualScripting;
+using UnityEditor;
 using UnityEngine;
 
 namespace Game.Weapon.Base
@@ -16,12 +18,13 @@ namespace Game.Weapon.Base
     {
         [SerializeField] private WeaponSpawner _weaponSpawner;
         [SerializeField] private CameraAim _cameraAim;
+        [SerializeField] private HealthController _healthController; // IT'S ONLY FOR CREATE FEATURE. IN FUTURE TO DELETE
         public WeaponEntry ActiveWeapon { get; private set; }
         
         public event Action<WeaponEntry> OnWeaponChanged;
         public void HandleInput(InputController input)
         {
-            if(ActiveWeapon == null) return;
+            if (ActiveWeapon == null || _healthController.IsDead) return;
             
             if (input.ShootPressedThisFrame) 
                 StartFire();

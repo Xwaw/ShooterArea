@@ -80,7 +80,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: af79d81eb45190a788bfc8421c0c5049, type: 3}
+  m_Sprite: {fileID: 7482667652216324306, guid: 299a367b5e491c01dbb9ccb045614c86, type: 3}
   m_Color: {r: 1, g: 0.73973227, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -105,6 +105,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Explosion
   _damage: 150
   _radius: 5
-  _damageLayer:
-    serializedVersion: 2
-    m_Bits: 64
+  lifeTime: 3

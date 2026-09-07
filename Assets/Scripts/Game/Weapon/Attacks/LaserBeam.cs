@@ -1,6 +1,7 @@
 using System.Collections;
 using Game.Core;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
@@ -33,7 +34,7 @@ namespace Game.Weapon.Attacks
         {
             yield return new WaitForSeconds(_lifeTime);
 
-            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.LaserBeam, gameObject);
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
         }
         
         public bool ActiveAttack(AttackContext context)

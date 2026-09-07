@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 21bf577767e9f1c08b5806dcb4c1a2da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7345733361238219807
+    second: ModernKnight_Idle_0
+  - first:
+      213: -7655346946423401437
+    second: ModernKnight_Idle_1
+  - first:
+      213: -8306743741987802074
+    second: ModernKnight_Idle_2
+  - first:
+      213: -6692510459383350180
+    second: ModernKnight_Idle_3
+  - first:
+      213: 5439904007205123450
+    second: ModernKnight_Idle_4
+  - first:
+      213: 2966641153616732307
+    second: ModernKnight_Idle_5
+  - first:
+      213: 7397091071313908651
+    second: ModernKnight_Idle_6
+  - first:
+      213: -7781012119565647805
+    second: ModernKnight_Idle_7
+  - first:
+      213: 1713665611149700685
+    second: ModernKnight_Idle_8
+  - first:
+      213: 6022028957432882524
+    second: ModernKnight_Idle_9
+  - first:
+      213: 8687302176578027835
+    second: ModernKnight_Idle_10
+  - first:
+      213: -4331730878932318162
+    second: ModernKnight_Idle_11
+  - first:
+      213: 1876966305177630132
+    second: ModernKnight_Idle_12
+  - first:
+      213: 3172317855492019096
+    second: ModernKnight_Idle_13
+  - first:
+      213: -6793987454876662063
+    second: ModernKnight_Idle_14
+  - first:
+      213: -5712094674452974269
+    second: ModernKnight_Idle_15
+  - first:
+      213: -8405054403892472163
+    second: ModernKnight_Idle_16
+  - first:
+      213: -3536615311614285762
+    second: ModernKnight_Idle_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ModernKnight_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1777
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c175b929941f560800000000000000
+      internalID: 7345733361238219807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1777
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324df02138eb2c590800000000000000
+      internalID: -7655346946423401437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1777
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6243e92e39488bc80800000000000000
+      internalID: -8306743741987802074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1777
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c7ed4123d6f13a0800000000000000
+      internalID: -6692510459383350180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1777
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a757fa96fdb6e7b40800000000000000
+      internalID: 5439904007205123450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1506
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39061694960ab2920800000000000000
+      internalID: 2966641153616732307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1506
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba311ec432fb7a660800000000000000
+      internalID: 7397091071313908651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1506
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340c74ce3ba440490800000000000000
+      internalID: -7781012119565647805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1506
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e61604bc928c710800000000000000
+      internalID: 1713665611149700685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1506
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5527e24e6b829350800000000000000
+      internalID: 6022028957432882524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1235
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3149636d4f7f8870800000000000000
+      internalID: 8687302176578027835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1235
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2806a257b992e3c0800000000000000
+      internalID: -4331730878932318162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1235
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b57d73f8e25c0a10800000000000000
+      internalID: 1876966305177630132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1235
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8931b3b2846560c20800000000000000
+      internalID: 3172317855492019096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1235
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6cd97e768e6b1a0800000000000000
+      internalID: -6793987454876662063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 964
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34574d558209ab0b0800000000000000
+      internalID: -5712094674452974269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 964
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9618223d8f3b5b80800000000000000
+      internalID: -8405054403892472163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ModernKnight_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 964
+        width: 171
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38e504ac1b6beec0800000000000000
+      internalID: -3536615311614285762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ec6ad1f7fec3eb388672b69da0122a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":171.0,"y":271.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ModernKnight_Idle_0: 7345733361238219807
+      ModernKnight_Idle_1: -7655346946423401437
+      ModernKnight_Idle_10: 8687302176578027835
+      ModernKnight_Idle_11: -4331730878932318162
+      ModernKnight_Idle_12: 1876966305177630132
+      ModernKnight_Idle_13: 3172317855492019096
+      ModernKnight_Idle_14: -6793987454876662063
+      ModernKnight_Idle_15: -5712094674452974269
+      ModernKnight_Idle_16: -8405054403892472163
+      ModernKnight_Idle_17: -3536615311614285762
+      ModernKnight_Idle_2: -8306743741987802074
+      ModernKnight_Idle_3: -6692510459383350180
+      ModernKnight_Idle_4: 5439904007205123450
+      ModernKnight_Idle_5: 2966641153616732307
+      ModernKnight_Idle_6: 7397091071313908651
+      ModernKnight_Idle_7: -7781012119565647805
+      ModernKnight_Idle_8: 1713665611149700685
+      ModernKnight_Idle_9: 6022028957432882524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

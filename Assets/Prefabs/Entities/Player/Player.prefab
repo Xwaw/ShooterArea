@@ -79,6 +79,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponController
   _weaponSpawner: {fileID: 0}
   _cameraAim: {fileID: 0}
+  _healthController: {fileID: 7026849896512089617}
 --- !u!1 &1045987134291998623
 GameObject:
   m_ObjectHideFlags: 0
@@ -143,6 +144,7 @@ GameObject:
   - component: {fileID: 2794539044673494287}
   - component: {fileID: 8147686894684199349}
   - component: {fileID: 3761108753165026795}
+  - component: {fileID: 4030682333395902113}
   m_Layer: 8
   m_Name: Render
   m_TagString: Untagged
@@ -260,6 +262,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Graphics.RenderManager
   _movementLogic: {fileID: 8153883113334861141}
+  FacingDirection: 1
 --- !u!114 &8147686894684199349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -273,6 +276,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStateController
   _movementLogic: {fileID: 8153883113334861141}
+  _healthController: {fileID: 7026849896512089617}
 --- !u!114 &3761108753165026795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -286,6 +290,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Graphics.PlayerAnimator
   _stateController: {fileID: 8147686894684199349}
+--- !u!114 &4030682333395902113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2941193693066835568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45a05e0c6382d7aff9b8f0937d2f13aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.EffectStatus.EffectsRender.InvisibilityRender
+  _statsController: {fileID: 6666592628573172193}
+  _renderers:
+  - {fileID: 1364668721634088049}
 --- !u!1 &3069691109345827271
 GameObject:
   m_ObjectHideFlags: 0
@@ -300,6 +319,7 @@ GameObject:
   - component: {fileID: 9135872425501556973}
   - component: {fileID: 2966022341129898204}
   - component: {fileID: 2368537066807706175}
+  - component: {fileID: 7432568579838839578}
   m_Layer: 8
   m_Name: Render
   m_TagString: Untagged
@@ -415,7 +435,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4728728763317df79abc9149b767b043, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Combat.Graphics.ArmsPivotAttacher
-  _neckPivot: {fileID: 493597042866437972}
+  _armsPivot: {fileID: 493597042866437972}
 --- !u!114 &2966022341129898204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443,7 +463,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Combat.Graphics.CombatAimRender
   _input: {fileID: 7148762140712424638}
-  _armPivot: {fileID: 1922672473507140888}
+  _armPivot: {fileID: 5255779516176867534}
+--- !u!114 &7432568579838839578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3069691109345827271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb50daedcc204254b89f4941adb704e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Combat.Graphics.ArmsRenderLogic
+  _renderPlayer: {fileID: 3025092263010789989}
+  _combatLogic: {fileID: 8629787349608496023}
+  _renderLogic: {fileID: 2794539044673494287}
 --- !u!1 &3402563721415662249
 GameObject:
   m_ObjectHideFlags: 0
@@ -569,6 +604,7 @@ MonoBehaviour:
   _animator: {fileID: 2966022341129898204}
   _aimRender: {fileID: 2368537066807706175}
   _attackPos: {fileID: 2769540288326074541}
+  IsAttacking: 0
 --- !u!1 &4781565790125926299
 GameObject:
   m_ObjectHideFlags: 0
@@ -618,6 +654,7 @@ GameObject:
   - component: {fileID: 7026849896512089617}
   - component: {fileID: 6666592628573172193}
   - component: {fileID: 4194650516868217212}
+  - component: {fileID: 4613209212153440296}
   - component: {fileID: 8252731182213236846}
   m_Layer: 8
   m_Name: Player
@@ -635,7 +672,7 @@ Transform:
   m_GameObject: {fileID: 5138388074218120435}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 25, y: 6, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -702,6 +739,7 @@ MonoBehaviour:
   _weaponInventory: {fileID: 2441379292101947728}
   _packetInventory: {fileID: 5326294751570566006}
   _stats: {fileID: 6666592628573172193}
+  _healthController: {fileID: 7026849896512089617}
 --- !u!114 &8153883113334861141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -716,8 +754,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementManager
   _rigidbody: {fileID: 6321728093370353380}
   _groundDetection: {fileID: 6109612427019650016}
-  _speed: 16
+  _statsController: {fileID: 6666592628573172193}
+  _acceleration: 12
+  _maxSpeed: 16
   _jumpForce: 38
+  _dodgeCooldown: 0.2
+  _dodgeDuration: 0.3
+  _dodgeForce: 45
 --- !u!114 &2441379292101947728
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -769,8 +812,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.StatsController
   Damage: 0
-  Defence: 0
-  AttackSpeed: 0
+  Defence: 3
+  AttackSpeed: 1
+  SpeedMultiplier: 1
+  AttackSpeedMultiplier: 1
+  IsInvisible: 0
 --- !u!114 &4194650516868217212
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -786,6 +832,19 @@ MonoBehaviour:
   _inventory: {fileID: 2441379292101947728}
   CombatController: {fileID: 6677017884263671961}
   WeaponController: {fileID: 4054263010598570102}
+--- !u!114 &4613209212153440296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5138388074218120435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b04767ca131b281efb4d99aa2bdbbe57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EffectController
+  _effectTick: 0.2
 --- !u!61 &8252731182213236846
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -29,7 +29,7 @@ namespace Game.Entities.Logic.Chases
         {
             _speedMultiplier = 5;
             
-            _controller.AnimatorController.Animator.Play("Run");
+            _controller.AnimatorController.Animator.Play("Walk");
             _isRage = true;
         }
 
@@ -39,14 +39,16 @@ namespace Game.Entities.Logic.Chases
             var distance = Vector2.Distance(_controller.Target.position, _controller.transform.position);
             
             if(distance < ViewDistance)
-                MovementLogic.Move(direction * _speedMultiplier);
+                MovementLogic.Velocity(direction * _speedMultiplier);
         }
 
         public override void StopChase()
         {
-            MovementLogic.Move(0);
+            MovementLogic.Velocity(0);
             _speedMultiplier = 1;
             _isRage = false;
+            
+            _controller.AnimatorController.Animator.Play("Walk");
         }
     }
 }

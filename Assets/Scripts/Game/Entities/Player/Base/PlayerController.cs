@@ -18,6 +18,8 @@ namespace Game.Entities.Player.Base
         [SerializeField] private WeaponInventory _weaponInventory;
         [SerializeField] private PacketInventory _packetInventory;
         [SerializeField] private StatsController _stats;
+        
+        [SerializeField] private HealthController _healthController;
 
         private void Awake()
         {
@@ -31,7 +33,15 @@ namespace Game.Entities.Player.Base
 
         private void Update()
         {
+            if (_healthController.IsDead) return;
+            
             AttackManager.UpdateAttackManager(_inputController);
+
+            if(_inputController.DropPressedThisFrame)
+            {
+                Debug.Log("Drop");
+                _weaponInventory.DropWeapon();
+            }
             
             if(_inputController.ScrollInput != 0)
                 _weaponInventory.Scroll(_inputController.ScrollInput);
@@ -50,6 +60,8 @@ namespace Game.Entities.Player.Base
 
         private void FixedUpdate()
         {
+            if(_healthController.IsDead) return;
+            
             if(!_movementLogic.IsDodging && !_movementLogic.IsCrouching)
                 _movementLogic.Move(_inputController.MoveInput);
             

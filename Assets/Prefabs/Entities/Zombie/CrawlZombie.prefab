@@ -46,8 +46,10 @@ GameObject:
   - component: {fileID: 8972131563131145416}
   - component: {fileID: 3831424822060788240}
   - component: {fileID: -2114654115469359663}
-  - component: {fileID: 3040593640916644904}
   - component: {fileID: 1233315623159938682}
+  - component: {fileID: 3040593640916644904}
+  - component: {fileID: 4857419549541647405}
+  - component: {fileID: 2382120584327393450}
   m_Layer: 6
   m_Name: CrawlZombie
   m_TagString: Enemy
@@ -128,8 +130,10 @@ MonoBehaviour:
   HealthController: {fileID: 8050467041269679406}
   DeathLogic: {fileID: 3831424822060788240}
   ChaseLogic: {fileID: -2114654115469359663}
+  AttackLogic: {fileID: 4857419549541647405}
   AnimatorController: {fileID: 1360961149791444507}
   Target: {fileID: 0}
+  EffectController: {fileID: 2382120584327393450}
   Stats: {fileID: 1233315623159938682}
 --- !u!114 &8972131563131145416
 MonoBehaviour:
@@ -145,8 +149,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Movement.MovementLogic
   _rigidbody: {fileID: 1644245117811657754}
   _groundDetection: {fileID: 4211259059048601569}
-  _speed: 2.5
+  _statsController: {fileID: 1233315623159938682}
+  _acceleration: 0
+  _maxSpeed: 3.5
   _jumpForce: 25
+  _dodgeCooldown: 0
+  _dodgeDuration: 0
+  _dodgeForce: 0
 --- !u!114 &3831424822060788240
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -159,6 +168,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7df746359e84405891d233d596ea9d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Logic.Deaths.NormalDeathLogic
+  PrefabPickup: {fileID: 8542084208662039064, guid: c44ea958df8d4376badd42e6616b3c3d, type: 3}
+  Drops: []
   _controller: {fileID: 7615864688813380499}
 --- !u!114 &-2114654115469359663
 MonoBehaviour:
@@ -176,6 +187,24 @@ MonoBehaviour:
   AttackDistance: 2
   MovementLogic: {fileID: 8972131563131145416}
   _controller: {fileID: 7615864688813380499}
+--- !u!114 &1233315623159938682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521053fec0624dc71bed88596e60f829, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.StatsController
+  Damage: 0
+  Defence: 0
+  AttackSpeed: 0
+  SpeedMultiplier: 1
+  AttackSpeedMultiplier: 1
+  IsInvisible: 0
 --- !u!61 &3040593640916644904
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -222,7 +251,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.5968933, y: 0.33102512}
   m_EdgeRadius: 0
---- !u!114 &1233315623159938682
+--- !u!114 &4857419549541647405
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -231,12 +260,25 @@ MonoBehaviour:
   m_GameObject: {fileID: 3104897486865248168}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 521053fec0624dc71bed88596e60f829, type: 3}
+  m_Script: {fileID: 11500000, guid: fa59a99b4877415b93795f9576e590e2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Base.StatsController
-  Damage: 0
-  Defence: 0
-  AttackSpeed: 0
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Logic.Attacks.MeleeAttackLogic
+  Damage: 4
+  AttackSpeed: 1
+  _controller: {fileID: 7615864688813380499}
+--- !u!114 &2382120584327393450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3104897486865248168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b04767ca131b281efb4d99aa2bdbbe57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.EffectStatus.EffectController
+  _effectTick: 0.2
 --- !u!1 &5407804593697940991
 GameObject:
   m_ObjectHideFlags: 0
@@ -416,6 +458,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Entities.Player.Graphics.RenderLogic
   _movementLogic: {fileID: 8972131563131145416}
+  FacingDirection: 1
 --- !u!114 &1360961149791444507
 MonoBehaviour:
   m_ObjectHideFlags: 0

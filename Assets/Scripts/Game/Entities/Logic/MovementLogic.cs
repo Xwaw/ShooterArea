@@ -71,6 +71,15 @@ namespace Game.Entities.Logic
                 _rigidbody.linearVelocity.y);
         }
 
+        public void Velocity(float input)
+        {
+            InputDirection = input;
+            
+            var targetSpeed = input * _maxSpeed * _statsController.SpeedMultiplier;
+            
+            _rigidbody.linearVelocity = new Vector2(targetSpeed, _rigidbody.linearVelocity.y);
+        }
+
         public void Jump()
         {
             if (_groundDetection.IsGrounded && !IsCrouching && !IsDodging)

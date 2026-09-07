@@ -11,14 +11,12 @@ namespace Game.EffectStatus
     {
         
         [SerializeField] private float _effectTick = 0.2f;
-        private List<EffectStatusBase> _effects = new List<EffectStatusBase>();
+        public List<EffectStatusBase> Effects = new List<EffectStatusBase>();
 
         private float _tickTimer;
 
         private void Awake()
         {
-            AddEffect(new FreezeEffect(1, 10));
-            AddEffect(new EffectsLogics.InvisibilityRender(1, 10));
         }
         
         private void Update()
@@ -29,7 +27,7 @@ namespace Game.EffectStatus
 
         private void TickTimer()
         {
-            if (_effects.Count <= 0) return;
+            if (Effects.Count <= 0) return;
             
             _tickTimer += Time.deltaTime;
 
@@ -37,7 +35,7 @@ namespace Game.EffectStatus
             
             _tickTimer = 0;
             
-            foreach (var effect in _effects)
+            foreach (var effect in Effects)
             {
                 effect.OnTick();
             }
@@ -45,34 +43,34 @@ namespace Game.EffectStatus
 
         private void UpdateDuration()
         {
-            if(_effects.Count == 0) return;
+            if(Effects.Count == 0) return;
             
-            for (int i = _effects.Count - 1; i >= 0; i--)
+            for (int i = Effects.Count - 1; i >= 0; i--)
             {
-                _effects[i].OnUpdateDuration();
+                Effects[i].OnUpdateDuration();
 
-                if (_effects[i].Expired)
-                    _effects.RemoveAt(i);
+                if (Effects[i].Expired)
+                    Effects.RemoveAt(i);
             }
         }
 
         public void RemoveEffect(EffectStatusBase effect)
         {
-            if(!_effects.Contains(effect)) return;
+            if(!Effects.Contains(effect)) return;
             
-            _effects.Remove(effect);
+            Effects.Remove(effect);
         }
 
         public void AddEffect(EffectStatusBase effect)
         {
-            if (_effects.Contains(effect)) return;
+            if (Effects.Contains(effect)) return;
             effect.OnApply(gameObject);
             
             Debug.Log("is");
             
-            _effects.Add(effect);
+            Effects.Add(effect);
             
-            Debug.Log(_effects.Count);
+            Debug.Log(Effects.Count);
         }
 
         private void OnDrawGizmos()

@@ -2,9 +2,12 @@ using System;
 using Enums;
 using Game.Core;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Game.Weapon.Base;
+using Interfaces.Systems;
 using Interfaces.Weapon;
 using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.XR;
 using Variables.Enums.Weapons;
@@ -42,7 +45,7 @@ namespace Game.Weapon.WeaponUses
             var spread = Vector3.up * currentRecoil;
             
             var direction = (transform.right + spread).normalized;
-            var lineBullet = GameBootstrap.AttacksFactory.GetAttack(_info.ObjectType);
+            var lineBullet = ObjectPoolManager.Instance.GetOrInstantiate(_info.BulletPrefab);
             lineBullet.transform.position = startPos;
             lineBullet.transform.rotation = Quaternion.identity;
 

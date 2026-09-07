@@ -1,26 +1,29 @@
 using System;
 using System.Collections;
 using Game.Core;
+using Game.Effects;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Interfaces.Entity;
+using Interfaces.Systems;
 using Interfaces.Weapon;
 using UnityEngine;
+using UnityEngine.Pool;
 using Variables.StringEnums.Attack;
+using Object = System.Object;
 
 namespace Game.Weapon.Attacks
 {
-    public class DirectionProjectile : MonoBehaviour, IAttack
+    public class DirectionProjectile : MonoBehaviour, IAttack, IObjectPooling
     {
-        [SerializeField] private GameObject _explosiveEffect;
         [SerializeField] private float _projectileSpeed;
-        
         private Rigidbody2D _rigidbody;
-        
-        private GameObject _instance;
+        private GameObject _explosionPrefab;
         
         private void Awake()
         {
             _rigidbody = GetComponent<Rigidbody2D>();
+            _explosionPrefab = GameBootstrap.PrefabRegistry.Prefabs[4];
         }
 
         public bool ActiveAttack(AttackContext context)
@@ -38,27 +41,22 @@ namespace Game.Weapon.Attacks
         private void OnTriggerEnter2D(Collider2D hit)
         {
             _rigidbody.linearVelocity = Vector2.zero;
-            _explosiveEffect.SetActive(true);
-            StartCoroutine(ExplosiveEffect(3));
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
         }
 
         private IEnumerator RocketLife(float time)
         {
             yield return new WaitForSeconds(time);
             
-            _explosiveEffect.SetActive(false);
-            
-            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Rocket, gameObject);
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
         }
 
-        private IEnumerator ExplosiveEffect(float time)
+        public void OnSpawn() { }
+        public void OnReturn()
         {
-            _explosiveEffect.SetActive(true);
-            yield return new WaitForSeconds(time);
-            
-            _explosiveEffect.SetActive(false);
-            
-            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Rocket, gameObject);
+            var instance = ObjectPoolManager.Instance.GetOrInstantiate(_explosionPrefab);
+            instance.transform.position = transform.position;
+            instance.GetComponent<Explosion>().ActiveExplode(transform.position);
         }
     }
 }

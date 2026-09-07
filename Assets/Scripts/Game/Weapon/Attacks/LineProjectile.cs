@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using Game.Core;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Interfaces;
 using Interfaces.Entity;
 using Interfaces.Weapon;
@@ -32,27 +33,37 @@ namespace Game.Weapon.Attacks
         {
             yield return new WaitForSeconds(_lifeTime);
 
-            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.BulletLine, gameObject);
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
         }
         
         public bool ActiveAttack(AttackContext attackContext)
         {
             var hit = Physics2D.Raycast(attackContext.StartPosition, attackContext.Direction, attackContext.Range);
-            
+
             if (hit.collider != null)
             {
-                hit.collider.TryGetComponent(out IHealth target);
+                Debug.Log("Hit: " + hit.collider.name);
+
+                var hasHealth = hit.collider.TryGetComponent(out IHealth target);
+                Debug.Log("Has IHealth: " + hasHealth);
 
                 if (target != null)
+                {
+                    Debug.Log("Calling TakeDamage");
                     target.TakeDamage(attackContext.Damage);
+                }
 
                 DrawLine(attackContext.StartPosition, hit.point);
             }
             else
             {
-                DrawLine(attackContext.StartPosition, attackContext.StartPosition + attackContext.Direction * attackContext.Range);
+                Debug.Log("Raycast missed");
+
+                DrawLine(
+                    attackContext.StartPosition,
+                    attackContext.StartPosition + attackContext.Direction * attackContext.Range);
             }
-            
+
             return true;
         }
     }

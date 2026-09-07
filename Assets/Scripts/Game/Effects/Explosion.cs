@@ -1,6 +1,9 @@
 using System;
+using System.Collections;
 using Game.Entities.Base;
+using Game.Systems.ObjectPooling;
 using Interfaces.Entity;
+using Interfaces.Systems;
 using UnityEngine;
 
 namespace Game.Effects
@@ -9,6 +12,8 @@ namespace Game.Effects
     {
         [SerializeField] private float _damage;
         [SerializeField] private float _radius;
+        
+        [SerializeField] private float lifeTime = 3f;
         private void Awake()
         {
             transform.localScale = Vector3.one * _radius;
@@ -16,9 +21,16 @@ namespace Game.Effects
             gameObject.SetActive(false);
         }
 
-        private void OnEnable()
+        private IEnumerator ReturnExplosion()
         {
-            var hits = Physics2D.OverlapCircleAll(transform.position, _radius);
+            yield return new WaitForSeconds(lifeTime);
+            
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
+        }
+
+        public void ActiveExplode(Vector3 position)
+        {
+            var hits = Physics2D.OverlapCircleAll(position, _radius);
 
             foreach (var hit in hits)
             {
@@ -27,6 +39,19 @@ namespace Game.Effects
                     enemy.TakeDamage(_damage);
                 }
             }
+            
+            StartCoroutine(ReturnExplosion());
+        }
+
+        public void OnReturn() { }
+        
+        private void OnDrawGizmos()
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(transform.position, _radius);
+
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawSphere(transform.position, _radius / 2);
         }
     }
 }

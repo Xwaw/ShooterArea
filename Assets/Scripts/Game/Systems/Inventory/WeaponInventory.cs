@@ -24,6 +24,12 @@ namespace Game.Systems.Inventory
             if(Slots.Count != 0)
                 if(Slots[ActiveSlot].ID == 0)
                     RemoveItem(0);
+
+            foreach (var slot in Slots)
+            {
+                if (slot.ID == weapon.ID)
+                    return;
+            }
             
             Slots.Add(weapon);
             
@@ -34,6 +40,15 @@ namespace Game.Systems.Inventory
         public void RemoveItem(int slotIndex)
         {
             Slots.RemoveAt(slotIndex);
+        }
+
+        public void DropWeapon()
+        {
+            if (Slots.Count == 0) return;
+            
+            OnWeaponChanged?.Invoke(Slots[ActiveSlot]);
+            
+            Slots.RemoveAt(ActiveSlot);
         }
 
         public void Scroll(float direction)

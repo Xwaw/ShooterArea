@@ -1,13 +1,15 @@
 using Game.Core;
 using Game.Systems.AttacksPooling;
+using Game.Systems.ObjectPooling;
 using Interfaces.Entity;
 using Interfaces.Weapon;
 using UnityEngine;
+using UnityEngine.Pool;
 using Variables.StringEnums.Attack;
 
 namespace Game.Weapon.Attacks
 {
-    public class LongSwing: MonoBehaviour, IAttack
+    public class Swing: MonoBehaviour, IAttack
     {
         private AttackContext _context;
         
@@ -31,7 +33,7 @@ namespace Game.Weapon.Attacks
                 }
             }
             
-            GameBootstrap.AttacksFactory.ReturnObject(AttacksFactory.ObjectType.Swing ,gameObject);
+            ObjectPoolManager.Instance.ReturnToPool(gameObject);
 
             return true;
         }

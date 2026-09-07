@@ -12,6 +12,8 @@ namespace Game.Entities.Enemy
         private readonly EnemyController _controller;
         private readonly Dictionary<EnemyBehaviour , IEnemyBehaviour> _behaviours;
         private IEnemyBehaviour _currentState;
+
+        public IEnemyBehaviour CurrentState => _currentState;
         public EnemyStateMachine(EnemyController controller)
         {
             _controller = controller;

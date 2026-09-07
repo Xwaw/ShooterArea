@@ -13,12 +13,12 @@ namespace Game.Entities.Logic.Chases
             var distance = Vector2.Distance(_controller.Target.position, _controller.transform.position);
             
             if(distance < ViewDistance)
-                MovementLogic.Move(direction);
+                MovementLogic.Velocity(direction);
         }
 
         public override void StopChase()
         {
-            MovementLogic.Move(0);
+            MovementLogic.Velocity(0);
         }
     }
 }

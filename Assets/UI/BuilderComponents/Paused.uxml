@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Root" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; justify-content: center; align-items: center; background-color: rgba(0, 0, 0, 0.75);">
+        <ui:VisualElement name="PausePanel" style="width: 400px; height: 383px; background-color: rgba(25, 25, 25, 0.95); border-top-width: 2px; border-bottom-width: 2px; border-left-width: 2px; border-right-width: 2px; border-top-color: white; border-bottom-color: white; border-left-color: white; border-right-color: white; align-items: center; justify-content: center;">
+            <ui:Label text="PAUSED" style="font-size: 48px; color: white; margin-bottom: 30px; -unity-text-align: middle-center;" />
+            <ui:Button text="Resume" name="ResumeButton" style="width: 200px; height: 40px; margin-bottom: 10px;" />
+            <ui:Button text="Options" name="OptionsButton" style="width: 200px; height: 40px; margin-bottom: 10px;" />
+            <ui:Button text="Main Menu" name="MainMenuButton" style="width: 200px; height: 40px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

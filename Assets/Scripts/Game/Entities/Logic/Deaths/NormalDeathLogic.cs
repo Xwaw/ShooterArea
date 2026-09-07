@@ -11,8 +11,10 @@ namespace Game.Entities.Logic.Deaths
         public override void HandleDeath()
         {
             _controller.AnimatorController.Animator.Play("Death");
+
+            SetDrop();
             
-            Destroy(_controller.gameObject, 2);
+            base.HandleDeath();
         }
     }
 }
